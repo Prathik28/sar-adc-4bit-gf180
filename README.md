@@ -124,7 +124,7 @@ The checks were mutation-tested: inverting the comparator polarity or skipping a
 
 ### Layout (complete at block and top level, checked with a rule subset and LVS)
 
-`layout/` is a Python layout flow built on the foundry's own GF180MCU device generators (NMOS, PMOS and MIM capacitor), run through the standalone `klayout` Python module. `python layout/top.py` builds the whole converter (`layout/adc4.gds`, picture `layout/adc4_layout.png`, 642 x 161 um) from the same netlist that was simulated:
+`layout/` is a Python layout flow built on the foundry's own GF180MCU device generators (NMOS, PMOS and MIM capacitor), run through the standalone `klayout` Python module. `python layout/top.py` builds the whole converter (`layout/adc4.gds`, picture `layout/adc4_layout.png`, 633 x 158 um) from the same netlist that was simulated:
 
 | Block | What is in it | Files |
 |---|---|---|
@@ -138,13 +138,14 @@ Smaller standalone cells (`inverter.py`, `gates.py`, `tgate.py`, `caparray.py` f
 | Check | Result |
 |---|---|
 | Rule subset (`drc_lite.py`: 54 rules for COMP, poly, implants, n-well, contacts and Metal1 to Metal4 with via1 to via3, values from the GF180MCU Design Manual section 7) | 0 violations on the full converter, each block and each cell |
-| Layout versus schematic (`lvs_lite.py`: KLayout netlist extraction; every net's pin location is probed and its device-terminal count compared, then the whole netlist is compared) | the full layout matches the simulated netlist: 490 transistors (456 digital + 34 analog), every signal net; each block and cell matches on its own |
+| Layout versus schematic (`lvs_lite.py`: KLayout netlist extraction; every net's pin location is probed and its device-terminal count compared, then the whole netlist is compared) | the full layout matches the simulated netlist: 488 transistors (456 digital + 32 analog), every signal net; each block and cell matches on its own |
 | Capacitor row | bottom nets of 8 / 4 / 2 / 1 / 1 units, a single top net, Metal3 / Metal4 spacing; its six pins sit on the same extracted nets as the switches and comparator |
 | Deliberate defects (open via or contact, cut rail strap, missing taps, a short between two nets, an open inter-block column for s0, clkc, vss and vdd, cut capacitor wires) | each one is caught; the control layout matches. The two blocks have separate substrate regions in this check, so ground must be wired with metal between them |
 
 Why unit cells in the capacitors: the PDK capacitor model is not proportional to area (a 3.31 um square is 24.96 fF, and larger single shapes give less per unit area, `results/layout_cap_shapes.json`). Drawing the 2x, 4x and 8x capacitors as single rectangles would put their ratios 3 to 8 % low, worth up to 0.27 LSB of DNL at the 7 to 8 transition, while identical units keep the ratios exact in the model (total 399.3 fF).
 
 Limits, stated plainly:
+- LVS builds its reference netlist with the same SPICE parser that drives placement, so it cannot catch a parser error. One got through: an earlier version also placed the two transistors inside the `TGW` subcircuit definition as separate devices (490 transistors, 642 x 161 um) while LVS reported a match. `analog.py` now skips subcircuit bodies.
 - The rule check is **not** the foundry signoff deck (it needs KLayout's Ruby engine) and the LVS is my own extraction recipe; both cover only what is listed in `drc_lite.py` / `lvs_lite.py`. Gate length, source / drain extension and the MIM geometry come from the foundry generators and are not re-checked.
 - The comparator is a plain placement of its 11 transistors, not a matched or symmetric layout, and there are no guard rings or dummy devices; the capacitors have no dummy ring and the one-row arrangement is not common-centroid.
 - The layout is routing-dominated (long single-row digital core, one track per net, generous pitches) and not area-optimised; there is no pad ring or ESD, so external nets (vin, vref, vcm, rst, clk, eoc, ...) end at their tracks.

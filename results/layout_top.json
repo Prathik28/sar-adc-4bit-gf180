@@ -1,12 +1,12 @@
 {
  "top_size_um": [
-  642.5,
-  160.6
+  633.2,
+  157.8
  ],
  "digital_cells": 175,
- "analog_cells": 28,
+ "analog_cells": 26,
  "capacitors": 16,
- "transistors": 490,
+ "transistors": 488,
  "nets_shared_between_blocks": 17,
  "rules_checked": 54,
  "rules_violated": 0

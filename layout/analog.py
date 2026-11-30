@@ -15,8 +15,13 @@ SPICE = pathlib.Path(__file__).resolve().parent.parent / "spice" / "adc_130b.sp"
 def parse():
     """transistors and TGW instances of the top level (analog part); returns (devices, tgws)"""
     devs, tgws = [], []
+    inside = False                     # skip subcircuit bodies: a TGW instance is placed as one cell
     for ln in SPICE.read_text().splitlines():
         t = ln.split()
+        if t and t[0].lower() in (".subckt", ".ends"):
+            inside = t[0].lower() == ".subckt"
+        if inside:
+            continue
         if not t or not t[0].startswith("X"):
             continue
         t = ["vss" if x == "0" else x for x in t]
