@@ -8,7 +8,7 @@ Course project for EEE F376 (Design Project), BITS Pilani, K K Birla Goa Campus,
 
 **Status**
 - Digital: complete and verified in simulation (RTL, gate-level cross-check, post-synthesis) and by formal proof.
-- Analog: complete in simulation (typical, corners, mismatch, dynamic test, MIM capacitors, input-noise sweep, comparator-offset Monte Carlo per corner). The main flow uses open-source GF180MCU models in ngspice; a Cadence Spectre port on the gpdk180 kit reruns the same tests and is reported separately, labelled gpdk180. Layout: complete at block and top level (175 digital cells, comparator, DAC switches, sampling gates, 16 unit capacitors, inter-block wiring); 0 violations in a 54-rule subset and LVS-matched to the simulated netlist; no foundry signoff DRC and no signoff extraction; wiring capacitance is estimated and re-simulated (see [Not verified](#not-verified)).
+- Analog: complete in simulation (typical, corners, mismatch, dynamic test, MIM capacitors, input-noise sweep, comparator-offset Monte Carlo per corner). The main flow uses open-source GF180MCU models in ngspice; a Cadence Spectre port on the gpdk180 kit reruns the same tests and is reported separately, labelled gpdk180. Layout: complete at block and top level (175 digital cells, comparator, DAC switches, sampling gates, 16 unit capacitors, inter-block wiring); 0 violations in a 54-rule subset and LVS-matched to the simulated netlist; no foundry signoff DRC and no signoff extraction; wiring capacitance is estimated and re-simulated: with it, three slow or low-supply corners lose codes at the full 50 MHz clock and recover at 25 MHz (see [Wiring capacitance](#wiring-capacitance-estimate-and-what-it-changed)).
 - FPGA: Vivado script and constraints are provided but **have not been run**.
 
 ## How it works
@@ -97,7 +97,7 @@ Flip-flop timing note: a hold time of -160 ps with a setup time of +160 ps means
 | ss | 125 | 1.8 | 16/16 | yes | 3 | 1 |
 | ff | -40 | 2.2 | 16/16 | yes | 2 | 1 |
 
-No corner loses a code or becomes non-monotonic. A "step with code error" means a transition sits more than about 1/8 LSB from ideal; the worst case is three steps in the upper codes. Full table in [`results/pvt_ramp64.md`](results/pvt_ramp64.md).
+Without wiring capacitance, no corner loses a code or becomes non-monotonic. A "step with code error" means a transition sits more than about 1/8 LSB from ideal; the worst case is three steps in the upper codes. Full table in [`results/pvt_ramp64.md`](results/pvt_ramp64.md).
 
 **Capacitor mismatch** (behavioural Monte Carlo of the binary-weighted array, 5,000 trials per point). The netlist uses ideal capacitors, so the unit-cap sigma below is an **assumption, not a PDK result**:
 
@@ -169,7 +169,27 @@ Run it with `make layout`.
 | Sine test ENOB (bits) | 3.97 | 0.61 | 3.81 |
 | Top plate: capacitance to ground / coupling (fF) | 20 (assumed) | 28 / 66 | 22 / 43 |
 
-What remains with the present routing: the whole curve sits 0.3 to 0.5 LSB low (the INL against ideal is mostly this offset), and in the ramp the first conversion after reset read one code low once (11 instead of 12 at 1.496 V; the same input reads 12 later in a run). PVT corners, mismatch, MIM models and noise have **not** been re-run with the wiring capacitance. Data: `results/parasitics_estimate.json`, `results/parasitic_sim.json`, `results/parasitic_before_reroute.json`. Run with `python layout/parasitics.py && python scripts/parasitic_sim.py` (ngspice, numpy and klayout; about 25 minutes).
+What remains with the present routing at the typical corner: the transitions sit 0.3 to 0.5 LSB below ideal, so the output reads high near each step (the INL against ideal is mostly this offset), and in the ramp the first conversion after reset read one code low once (11 instead of 12 at 1.496 V; the same input reads 12 later in a run).
+
+**Corners, mismatch and noise with the wiring capacitance** (`scripts/parasitic_corners.py`, `results/parasitic_corners.json`; 64-step ramps, so DNL is resolved to 0.25 LSB). **The layout does not keep 16 codes at every corner at the full clock rate:**
+
+| Corner, T (C), VDD (V) | No wiring capacitance, 50 MHz clock | With wiring, 50 MHz | With wiring, 25 MHz |
+|---|---|---|---|
+| ss, 27, 2.0 | 16/16 | **15/16** (code 0 missing) | 16/16, max DNL 0 |
+| tt, 27, 1.8 | 16/16 | **15/16** (code 0 missing) | 16/16, max DNL 0 |
+| ss, 125, 1.8 | 16/16 | **7/16**, non-monotonic | 16/16, max DNL 0.25 |
+| the other 8 corners | 16/16 | 16/16, monotonic, max DNL 0.25 | not run |
+
+All three failing corners recover at half the clock rate (all stimulus times doubled; 4.17 instead of 8.33 MS/s), so the limit is speed: with this wiring the converter is not fast enough there. Rates between the two were not tried.
+
+| With wiring capacitance, 50 MHz | Result |
+|---|---|
+| Threshold-voltage mismatch, 4 typical + 3 ss + 3 ff seeds | 9 of 10 keep 16/16 codes; one ss seed gives 15/16. Typical and ff seeds read 0.25 to 0.47 LSB high on average, ss seeds 0.45 to 0.8 LSB low (in the ss seeds this average includes a wrong first conversion after reset where there is one) |
+| Input-referred white noise 0.1 to 20 mV rms, typical, sine test | ENOB 3.78 to 3.86, against 3.94 to 3.97 on the same netlist without wiring capacitance |
+
+The same nominal wiring capacitance is used in every corner (metal corners are not varied). MIM capacitor models have **not** been re-run with it. Some noise runs need the clock delayed by 1 ps: a noise-source time step otherwise lands on a clock edge at 9.37 us and ngspice aborts; the script detects this and retries.
+
+Data: `results/parasitics_estimate.json`, `results/parasitic_sim.json`, `results/parasitic_corners.json`, `results/parasitic_before_reroute.json`. Run with `python layout/parasitics.py && python scripts/parasitic_sim.py` (ngspice, numpy and klayout; about 25 minutes), then `python scripts/parasitic_corners.py -j 2` (about 4 hours).
 
 ### Extra verification: GF180MCU, ngspice 36
 
@@ -262,7 +282,7 @@ Set `GF180_MODELS` to use a PDK checkout in another location. The 128-step ramp 
 
 ## Not verified
 
-- **Layout and parasitics.** The whole converter is laid out (see Layout above), but it is checked only with a rule subset and my own LVS. It has no pad ring, and the comparator and capacitors are not matched layouts. Foundry signoff checks (DRC and LVS) and signoff parasitic extraction have not been done. Wiring capacitance is only estimated (see above), and only at the typical corner with ideal capacitors.
+- **Layout and parasitics.** The whole converter is laid out (see Layout above), but it is checked only with a rule subset and my own LVS. It has no pad ring, and the comparator and capacitors are not matched layouts. Foundry signoff checks (DRC and LVS) and signoff parasitic extraction have not been done. Wiring capacitance is only estimated (see above), with the same nominal values in every corner and with ideal capacitors; with it, three slow or low-supply corners fail at the full 50 MHz clock and pass at 25 MHz.
 - **Cadence design flow.** The original Virtuoso schematic and the course PDK setup were not used. Cadence Spectre was run only on the netlists ported to the gpdk180 kit (section above; gpdk180 numbers, not GF180). Circuit parameters of that port (1.8 V supply, 0.18 um length) are not the original design's.
 - **MIM capacitors.** Simulated with the PDK MIM models: typical corner (both PDK revisions) and the ss / 125 C and ff / -40 C corners (newer PDK revision with ngspice 42 only, because the older revision aborts). The 256-step MIM ramp and the Spectre MIM runs use one model each. The GF180 PDK has no per-instance MIM mismatch (only a global skew); the converter-level mismatch runs use ideal capacitors, so capacitor mismatch is only covered by the behavioural Monte Carlo.
 - **Noise.** Only an injected white-noise source at the input was swept (0.1 to 20 mV rms, one realisation per level). Device thermal / flicker noise, kT/C sampling noise (calculated only) and clock jitter were not simulated.
