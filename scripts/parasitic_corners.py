@@ -4,7 +4,7 @@
  pvt   : the 11 corners of run_batch.py, 64-step ramp, with wiring ("par")
  mm    : the 10 mismatch seeds, 64-step ramp, "flat" (no wiring) and "par" on the same netlist and seed
  noise : the 6 input-noise levels, sine test, "flat" and "par"
- slow  : the PVT corners that lose codes with wiring, again with every stimulus time doubled (half the clock rate)
+ slow  : the 11 corners again with every stimulus time doubled (25 MHz clock, the rate quoted with wiring)
 The wiring capacitance is the nominal estimate in every corner (metal corners are not varied).
 usage: parasitic_corners.py [-j 8] [--analyse-only]   (finished runs are reused if newer than the estimate)"""
 import json, pathlib, re, subprocess, sys
@@ -16,14 +16,13 @@ sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "layout")]
 import analyze, run_batch, parasitic_sim as P, spicelib as L
 
 EST = ROOT / "results/parasitics_estimate.json"
-SLOW = ("ss_27_2.0", "tt_27_1.8", "ss_125_1.8")
 
 
 def jobs():
     J = [("par", "pvt", n, a) for n, a in run_batch.pvt_jobs()]
     J += [(v, "mm", n, a) for n, a in run_batch.mm_jobs() for v in ("flat", "par")]
     J += [(v, "noise", n, a) for n, a in run_batch.noise_jobs() for v in ("flat", "par")]
-    J += [("par", "slow", n, a) for n, a in run_batch.pvt_jobs() if n in SLOW]
+    J += [("par", "slow", n, a) for n, a in run_batch.pvt_jobs()]
     return J
 
 
@@ -99,8 +98,7 @@ def main():
         vdd = float(a[a.index("--vdd") + 1])
         out["pvt"].append(dict(run=n, **ramp("par", "pvt", n, vdd)))
     for n, a in run_batch.pvt_jobs():
-        if n in SLOW:
-            out["slow"].append(dict(run=n, **ramp("par", "slow", n, float(a[a.index("--vdd") + 1]))))
+        out["slow"].append(dict(run=n, **ramp("par", "slow", n, float(a[a.index("--vdd") + 1]))))
     for n, _ in run_batch.mm_jobs():
         _, corner, seed = n.split("_")
         out["mm"].append(dict(corner=corner, seed=int(seed), flat=ramp("flat", "mm", n, 2.0), par=ramp("par", "mm", n, 2.0)))
