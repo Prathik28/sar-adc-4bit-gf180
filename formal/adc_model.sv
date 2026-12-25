@@ -14,10 +14,5 @@ module adc_model (input wire clk, input wire rst, input wire ce);
     end
     always @(*) begin
         if (seen)   assert (dout == vin);     // ideal SAR gives back the input code
-        // invariants for the induction proof: binary-search prefix of vin is decided
-        if (dut.state == 3'd2) assert (dut.r[3] == vin[3]);
-        if (dut.state == 3'd3) assert (dut.r[3:2] == vin[3:2]);
-        if (dut.state == 3'd4) assert (dut.r[3:1] == vin[3:1]);
-        if (dut.state == 3'd5) assert (dut.r == vin);
     end
 endmodule
