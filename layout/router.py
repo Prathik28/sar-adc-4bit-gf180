@@ -16,8 +16,9 @@ U = 1000
 GAP_X_DIGITAL = 0.45  # extra space between cells
 GAP_X = GAP_X_DIGITAL
 TAP_EVERY = 16.0
-TRACK0 = 7.8
-TRACK_PITCH = 0.70
+TRACK_PITCH = 1.40     # signal track, gap, shield line, gap
+SHARE_GAP = 1.5        # clear space between two nets on the same track
+TRACK0 = 8.5
 LAYER = dict(drc_lite.LAYERS)
 
 
@@ -85,14 +86,24 @@ def _stack(row, x, y, level):
     row.box("m3", x - 0.19, y - 0.19, x + 0.19, y + 0.19)
 
 
-def route(row, pins_of_net, skip=(), track0=TRACK0):
-    """one Metal4 track per net, Metal3 verticals from every pin, via stacks at the pins"""
+def route(row, pins_of_net, skip=(), track0=TRACK0, exclusive=frozenset(), level=lambda n: 1):
+    """Metal4 trunks with Metal3 verticals and via stacks at the pins.
+
+    Nets whose spans do not overlap share a track (left-edge assignment); nets in `exclusive` (those that are
+    later extended sideways) get a track of their own; `level` orders them (lower numbers get lower tracks, so
+    shorter vertical wires). Every track is separated from the next by a grounded
+    Metal4 shield line, so long parallel signals couple to ground instead of to each other."""
     sig = {n: ps for n, ps in pins_of_net.items() if n not in skip}
-    order = sorted(sig, key=lambda n: min(q["x"] for q in sig[n]))
-    tracks = {}
-    for k, n in enumerate(order):
-        y = track0 + TRACK_PITCH * k
-        tracks[n] = y
+    span = {n: (min(q["x"] for q in ps), max(q["x"] for q in ps)) for n, ps in sig.items()}
+    last_right, tracks = [], {}                   # per shared track: right end of its last net
+    for n in sorted(sig, key=lambda n: (level(n), span[n][0])):
+        lo, hi = span[n]
+        k = next((i for i, r in enumerate(last_right) if n not in exclusive and r is not None and r + SHARE_GAP < lo), None)
+        if k is None:
+            k = len(last_right); last_right.append(None)
+        last_right[k] = None if n in exclusive else hi
+        tracks[n] = track0 + TRACK_PITCH * k
+    for n, y in tracks.items():
         xs = [q["x"] for q in sig[n]]
         for q in sig[n]:
             _stack(row, q["x"], q["y"], q["level"])
@@ -103,7 +114,20 @@ def route(row, pins_of_net, skip=(), track0=TRACK0):
     return tracks
 
 
-def build(max_cells=None, verbose=True, rail_pins=False):
+def shield(row, tracks, x, y_from):
+    """grounded Metal4 lines below, between and above the tracks, tied together by a Metal3 riser at x, which
+    starts at y_from (a point already on the vss net). Returns the riser as (x, ylo, yhi)."""
+    ys = [min(tracks.values()) - TRACK_PITCH / 2]
+    ys += [y + TRACK_PITCH / 2 for y in sorted(set(tracks.values()))]
+    for y in ys:
+        row.box("m4", row.x0, y - 0.19, row.x1, y + 0.19)
+        row.box("m3", x - 0.19, y - 0.19, x + 0.19, y + 0.19)
+        row.box("via3", x - 0.13, y - 0.13, x + 0.13, y + 0.13)
+    row.box("m3", x - 0.14, min(y_from, ys[0]), x + 0.14, max(ys) + 0.19)
+    return x, min(y_from, ys[0]) - 0.19, max(ys) + 0.19
+
+
+def build(max_cells=None, verbose=True, rail_pins=False, exclusive=frozenset()):
     global GAP_X
     GAP_X = GAP_X_DIGITAL                  # analog.build changes it; always start from the digital value
     leaves = __import__("spicenet").digital_core()
@@ -136,9 +160,12 @@ def build(max_cells=None, verbose=True, rail_pins=False):
         tx, tv = row.taps[0] + 0.25, row.taps[1] + 0.25          # different columns, so the two Metal3 wires cannot cross
         pins_of_net["vss"].append(dict(x=tx, y=-0.6, level="m1", probe=(tx, -0.6), cell="rail", pin="vss"))
         pins_of_net["vdd"].append(dict(x=tv, y=stdcells.YTOP + 0.6, level="m1", probe=(tv, stdcells.YTOP + 0.6), cell="rail", pin="vdd"))
-        tracks = route(row, pins_of_net, skip=())
+        tracks = route(row, pins_of_net, skip=(), exclusive=exclusive)
     else:
-        tracks = route(row, pins_of_net, skip=("vdd", "vss"))
+        tx = row.taps[0] + 0.25
+        _stack(row, tx, -0.6, "m1")                               # ties the shield riser to the vss rail
+        tracks = route(row, pins_of_net, skip=("vdd", "vss"), exclusive=exclusive)
+    shield(row, tracks, tx, -0.6)
     row.top.flatten(True)
     info = dict(row=row, leaves=leaves, pins=pins_of_net, tracks=tracks)
     if verbose:

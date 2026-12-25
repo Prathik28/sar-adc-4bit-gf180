@@ -1,1028 +1,1017 @@
 {
  "note": "estimate from layout geometry, not a signoff extraction; see layout/parasitics.py",
  "top_plate": {
-  "ground_fF": 28.039,
-  "coupling_fF": 66.205,
+  "ground_fF": 21.924,
+  "coupling_fF": 42.873,
   "to_bottom_plates_fF": {
    "b0": 0.1046,
    "b1": 0.2267,
    "b2": 0.4707,
-   "b3": 0.9425,
-   "bt": 0.0523
+   "b3": 0.9362,
+   "bt": 0.0586
   },
   "to_other_nets_fF": {
-   "vcm": 15.3559,
-   "q": 14.8196,
-   "pht": 12.4822,
-   "vss": 8.5686,
-   "tail": 4.5482,
-   "outn": 2.8833,
-   "vdd": 2.847,
-   "outp": 1.5543,
-   "p": 1.1384,
-   "phtb": 0.0603,
-   "vref": 0.0251,
-   "dn0": 0.0126,
-   "dn1": 0.0126,
-   "dn2": 0.0126,
-   "dn3": 0.0126,
+   "vss": 23.2111,
+   "vcm": 6.1831,
+   "pht": 5.5698,
+   "q": 4.2369,
+   "tail": 1.6826,
+   "phtb": 0.0666,
+   "vdd": 0.0254,
+   "s0": 0.0126,
    "s0n": 0.0126,
-   "upb0": 0.0126,
-   "upb1": 0.0126,
-   "upb2": 0.0126,
-   "upb3": 0.0126,
    "clkc": 0.0063,
-   "s0": 0.0063
+   "dn0": 0.0063,
+   "dn1": 0.0063,
+   "dn2": 0.0063,
+   "dn3": 0.0063,
+   "outn": 0.0063,
+   "outp": 0.0063,
+   "p": 0.0063,
+   "upb0": 0.0063,
+   "upb1": 0.0063,
+   "upb2": 0.0063,
+   "upb3": 0.0063
   }
  },
  "nets": {
   "q0": {
-   "ground_fF": 20.446,
-   "coupling_fF": 46.888
+   "ground_fF": 21.256,
+   "coupling_fF": 65.536
   },
   "XN.q0n": {
-   "ground_fF": 6.846,
-   "coupling_fF": 19.088
+   "ground_fF": 7.386,
+   "coupling_fF": 22.762
   },
   "q1": {
-   "ground_fF": 18.83,
-   "coupling_fF": 35.041
+   "ground_fF": 20.269,
+   "coupling_fF": 70.504
   },
   "XN.q1n": {
-   "ground_fF": 2.662,
-   "coupling_fF": 5.926
+   "ground_fF": 3.112,
+   "coupling_fF": 7.53
   },
   "rst": {
-   "ground_fF": 1.209,
-   "coupling_fF": 1.977
+   "ground_fF": 1.479,
+   "coupling_fF": 2.846
   },
   "XN.rstn": {
-   "ground_fF": 7.956,
-   "coupling_fF": 16.288
+   "ground_fF": 9.215,
+   "coupling_fF": 25.76
   },
   "q2": {
-   "ground_fF": 19.783,
-   "coupling_fF": 23.856
+   "ground_fF": 21.042,
+   "coupling_fF": 75.636
   },
   "XN.q2n": {
-   "ground_fF": 3.694,
-   "coupling_fF": 8.429
+   "ground_fF": 4.324,
+   "coupling_fF": 10.997
   },
   "XN.XI2.n": {
-   "ground_fF": 2.978,
-   "coupling_fF": 4.237
+   "ground_fF": 3.698,
+   "coupling_fF": 5.02
   },
   "XN.t2": {
-   "ground_fF": 3.302,
-   "coupling_fF": 6.817
+   "ground_fF": 3.212,
+   "coupling_fF": 8.526
   },
   "XN.XI3.n": {
-   "ground_fF": 3.158,
-   "coupling_fF": 4.068
+   "ground_fF": 3.698,
+   "coupling_fF": 5.364
   },
   "XN.t3": {
-   "ground_fF": 3.152,
-   "coupling_fF": 5.009
+   "ground_fF": 3.782,
+   "coupling_fF": 6.616
   },
   "XN.XI4.n": {
-   "ground_fF": 3.479,
-   "coupling_fF": 5.38
+   "ground_fF": 3.749,
+   "coupling_fF": 5.473
   },
   "XN.x1": {
-   "ground_fF": 3.418,
-   "coupling_fF": 6.429
+   "ground_fF": 2.879,
+   "coupling_fF": 6.225
   },
   "XN.XI8.n": {
-   "ground_fF": 3.608,
-   "coupling_fF": 5.737
+   "ground_fF": 3.698,
+   "coupling_fF": 5.217
   },
   "XN.x1g": {
-   "ground_fF": 4.833,
-   "coupling_fF": 7.765
+   "ground_fF": 4.114,
+   "coupling_fF": 13.091
   },
   "XN.XI5.n": {
-   "ground_fF": 3.788,
-   "coupling_fF": 4.862
+   "ground_fF": 3.518,
+   "coupling_fF": 5.39
   },
   "XN.t5": {
-   "ground_fF": 4.063,
-   "coupling_fF": 8.273
+   "ground_fF": 3.883,
+   "coupling_fF": 9.06
   },
   "XN.XI6.n": {
-   "ground_fF": 4.077,
-   "coupling_fF": 4.944
+   "ground_fF": 3.627,
+   "coupling_fF": 5.526
   },
   "XN.t6": {
-   "ground_fF": 3.9,
-   "coupling_fF": 7.636
+   "ground_fF": 3.72,
+   "coupling_fF": 7.37
   },
   "XN.XI7.n": {
-   "ground_fF": 4.199,
-   "coupling_fF": 7.089
+   "ground_fF": 3.569,
+   "coupling_fF": 6.488
   },
   "XN.x2": {
-   "ground_fF": 4.81,
-   "coupling_fF": 8.428
+   "ground_fF": 4.27,
+   "coupling_fF": 10.279
   },
   "XN.XR0.n": {
-   "ground_fF": 4.327,
-   "coupling_fF": 5.549
+   "ground_fF": 3.518,
+   "coupling_fF": 4.804
   },
   "d0": {
-   "ground_fF": 5.133,
-   "coupling_fF": 12.006
+   "ground_fF": 3.334,
+   "coupling_fF": 10.246
   },
   "XN.XR1.n": {
-   "ground_fF": 4.507,
-   "coupling_fF": 6.738
+   "ground_fF": 3.518,
+   "coupling_fF": 5.041
   },
   "d1": {
-   "ground_fF": 6.563,
-   "coupling_fF": 13.376
+   "ground_fF": 4.944,
+   "coupling_fF": 17.083
   },
   "XN.XR2.n": {
-   "ground_fF": 4.687,
-   "coupling_fF": 8.139
+   "ground_fF": 3.518,
+   "coupling_fF": 6.224
   },
   "d2": {
-   "ground_fF": 7.993,
-   "coupling_fF": 21.947
+   "ground_fF": 6.554,
+   "coupling_fF": 26.083
   },
   "clk": {
-   "ground_fF": 105.669,
-   "coupling_fF": 219.401
+   "ground_fF": 80.712,
+   "coupling_fF": 206.159
   },
   "XR.XF0.clkb": {
-   "ground_fF": 12.672,
-   "coupling_fF": 30.613
+   "ground_fF": 9.525,
+   "coupling_fF": 21.157
   },
   "XR.XF0.a": {
-   "ground_fF": 7.7,
-   "coupling_fF": 19.393
+   "ground_fF": 5.946,
+   "coupling_fF": 12.406
   },
   "XR.XF0.b": {
-   "ground_fF": 7.923,
-   "coupling_fF": 17.72
+   "ground_fF": 4.145,
+   "coupling_fF": 9.124
   },
   "XR.XF0.c1": {
-   "ground_fF": 5.153,
-   "coupling_fF": 12.298
+   "ground_fF": 4.164,
+   "coupling_fF": 7.465
   },
   "XR.XF0.c": {
-   "ground_fF": 8.104,
-   "coupling_fF": 16.178
+   "ground_fF": 5.946,
+   "coupling_fF": 11.949
   },
   "q0b": {
-   "ground_fF": 15.121,
-   "coupling_fF": 16.854
+   "ground_fF": 10.939,
+   "coupling_fF": 44.074
   },
   "XR.XF1.clkb": {
-   "ground_fF": 14.021,
-   "coupling_fF": 33.277
+   "ground_fF": 9.525,
+   "coupling_fF": 22.698
   },
   "XR.XF1.a": {
-   "ground_fF": 8.619,
-   "coupling_fF": 20.606
+   "ground_fF": 6.055,
+   "coupling_fF": 13.3
   },
   "XR.XF1.b": {
-   "ground_fF": 8.623,
-   "coupling_fF": 19.309
+   "ground_fF": 4.576,
+   "coupling_fF": 10.12
   },
   "XR.XF1.c1": {
-   "ground_fF": 5.693,
-   "coupling_fF": 13.339
+   "ground_fF": 4.164,
+   "coupling_fF": 7.831
   },
   "XR.XF1.c": {
-   "ground_fF": 8.914,
-   "coupling_fF": 16.955
+   "ground_fF": 5.946,
+   "coupling_fF": 12.233
   },
   "q1b": {
-   "ground_fF": 14.007,
-   "coupling_fF": 20.845
+   "ground_fF": 9.556,
+   "coupling_fF": 36.093
   },
   "XR.XF2.clkb": {
-   "ground_fF": 15.37,
-   "coupling_fF": 34.097
+   "ground_fF": 9.525,
+   "coupling_fF": 22.761
   },
   "XR.XF2.a": {
-   "ground_fF": 9.319,
-   "coupling_fF": 23.012
+   "ground_fF": 5.946,
+   "coupling_fF": 14.019
   },
   "XR.XF2.b": {
-   "ground_fF": 9.432,
-   "coupling_fF": 21.738
+   "ground_fF": 5.115,
+   "coupling_fF": 12.081
   },
   "XR.XF2.c1": {
-   "ground_fF": 6.233,
-   "coupling_fF": 14.381
+   "ground_fF": 4.164,
+   "coupling_fF": 8.198
   },
   "XR.XF2.c": {
-   "ground_fF": 9.833,
-   "coupling_fF": 17.586
+   "ground_fF": 6.055,
+   "coupling_fF": 13.284
   },
   "q2b": {
-   "ground_fF": 13.224,
-   "coupling_fF": 27.53
+   "ground_fF": 8.502,
+   "coupling_fF": 29.038
   },
   "XO.q2b": {
-   "ground_fF": 14.339,
-   "coupling_fF": 34.465
+   "ground_fF": 8.584,
+   "coupling_fF": 23.614
   },
   "XO.q1b": {
-   "ground_fF": 15.589,
-   "coupling_fF": 32.189
+   "ground_fF": 10.013,
+   "coupling_fF": 27.373
   },
   "XO.q0b": {
-   "ground_fF": 12.029,
-   "coupling_fF": 28.824
+   "ground_fF": 8.252,
+   "coupling_fF": 22.653
   },
   "XO.XI3.n": {
-   "ground_fF": 6.955,
-   "coupling_fF": 11.138
+   "ground_fF": 4.527,
+   "coupling_fF": 6.765
   },
   "XO.a3": {
-   "ground_fF": 6.836,
-   "coupling_fF": 11.392
+   "ground_fF": 4.498,
+   "coupling_fF": 7.769
   },
   "XO.XI4.n": {
-   "ground_fF": 7.025,
-   "coupling_fF": 13.391
+   "ground_fF": 4.417,
+   "coupling_fF": 8.348
   },
   "setb3": {
-   "ground_fF": 31.42,
-   "coupling_fF": 38.186
+   "ground_fF": 26.384,
+   "coupling_fF": 89.026
   },
   "XO.XI5.n": {
-   "ground_fF": 7.205,
-   "coupling_fF": 13.756
+   "ground_fF": 4.417,
+   "coupling_fF": 7.963
   },
   "XO.a5": {
-   "ground_fF": 7.196,
-   "coupling_fF": 13.546
+   "ground_fF": 4.678,
+   "coupling_fF": 9.021
   },
   "XO.XI6.n": {
-   "ground_fF": 7.385,
-   "coupling_fF": 12.911
+   "ground_fF": 4.417,
+   "coupling_fF": 7.857
   },
   "setb2": {
-   "ground_fF": 27.974,
-   "coupling_fF": 34.349
+   "ground_fF": 22.578,
+   "coupling_fF": 79.836
   },
   "XO.XI7.n": {
-   "ground_fF": 7.565,
-   "coupling_fF": 12.682
+   "ground_fF": 4.417,
+   "coupling_fF": 6.595
   },
   "XO.a7": {
-   "ground_fF": 7.556,
-   "coupling_fF": 14.25
+   "ground_fF": 3.598,
+   "coupling_fF": 7.576
   },
   "XO.XI8.n": {
-   "ground_fF": 7.745,
-   "coupling_fF": 14.847
+   "ground_fF": 4.417,
+   "coupling_fF": 6.087
   },
   "setb1": {
-   "ground_fF": 24.308,
-   "coupling_fF": 36.84
+   "ground_fF": 14.236,
+   "coupling_fF": 54.575
   },
   "XO.XI9.n": {
-   "ground_fF": 7.925,
-   "coupling_fF": 11.864
+   "ground_fF": 3.698,
+   "coupling_fF": 6.653
   },
   "XO.a9": {
-   "ground_fF": 7.915,
-   "coupling_fF": 17.504
+   "ground_fF": 4.318,
+   "coupling_fF": 8.432
   },
   "XO.XI10.n": {
-   "ground_fF": 8.214,
-   "coupling_fF": 13.666
+   "ground_fF": 3.807,
+   "coupling_fF": 6.5
   },
   "setb0": {
-   "ground_fF": 20.752,
-   "coupling_fF": 36.716
+   "ground_fF": 12.838,
+   "coupling_fF": 32.922
   },
   "XO.XI11.n": {
-   "ground_fF": 8.285,
-   "coupling_fF": 11.175
+   "ground_fF": 3.698,
+   "coupling_fF": 5.719
   },
   "XO.a11": {
-   "ground_fF": 8.275,
-   "coupling_fF": 15.476
+   "ground_fF": 3.059,
+   "coupling_fF": 6.093
   },
   "XO.XI12.n": {
-   "ground_fF": 8.464,
-   "coupling_fF": 16.023
+   "ground_fF": 3.698,
+   "coupling_fF": 4.709
   },
   "eoc": {
-   "ground_fF": 4.196,
-   "coupling_fF": 10.493
+   "ground_fF": 1.138,
+   "coupling_fF": 2.303
   },
   "XS0a.n": {
-   "ground_fF": 8.644,
-   "coupling_fF": 14.389
+   "ground_fF": 2.439,
+   "coupling_fF": 3.482
   },
   "s0a": {
-   "ground_fF": 8.744,
-   "coupling_fF": 17.409
+   "ground_fF": 2.988,
+   "coupling_fF": 4.535
   },
   "XS0b.n": {
-   "ground_fF": 8.824,
-   "coupling_fF": 18.179
+   "ground_fF": 2.439,
+   "coupling_fF": 3.582
   },
   "s0": {
-   "ground_fF": 111.13,
-   "coupling_fF": 273.842
+   "ground_fF": 77.134,
+   "coupling_fF": 220.146
   },
   "s0n": {
-   "ground_fF": 125.138,
-   "coupling_fF": 282.196
+   "ground_fF": 84.172,
+   "coupling_fF": 202.892
   },
   "XPT.n": {
-   "ground_fF": 9.094,
-   "coupling_fF": 18.874
+   "ground_fF": 2.439,
+   "coupling_fF": 3.65
   },
   "pht": {
-   "ground_fF": 46.687,
-   "coupling_fF": 146.281
+   "ground_fF": 33.961,
+   "coupling_fF": 130.939
   },
   "phtb": {
-   "ground_fF": 41.598,
-   "coupling_fF": 140.334
+   "ground_fF": 30.895,
+   "coupling_fF": 128.973
   },
   "clkc": {
-   "ground_fF": 71.166,
-   "coupling_fF": 203.812
+   "ground_fF": 42.296,
+   "coupling_fF": 146.929
   },
   "setn0": {
-   "ground_fF": 9.745,
-   "coupling_fF": 24.574
+   "ground_fF": 2.73,
+   "coupling_fF": 5.736
   },
   "comp": {
-   "ground_fF": 42.862,
-   "coupling_fF": 82.902
+   "ground_fF": 22.087,
+   "coupling_fF": 81.717
   },
   "XMA0.n": {
-   "ground_fF": 9.634,
-   "coupling_fF": 20.362
+   "ground_fF": 2.978,
+   "coupling_fF": 5.015
   },
   "ma0": {
-   "ground_fF": 9.848,
-   "coupling_fF": 27.901
+   "ground_fF": 3.282,
+   "coupling_fF": 7.309
   },
   "r0": {
-   "ground_fF": 21.586,
-   "coupling_fF": 47.577
+   "ground_fF": 7.916,
+   "coupling_fF": 21.171
   },
   "XMB0.n": {
-   "ground_fF": 9.903,
-   "coupling_fF": 20.057
+   "ground_fF": 3.338,
+   "coupling_fF": 3.868
   },
   "mb0": {
-   "ground_fF": 9.788,
-   "coupling_fF": 17.315
+   "ground_fF": 2.233,
+   "coupling_fF": 3.156
   },
   "XMO0.n": {
-   "ground_fF": 10.135,
-   "coupling_fF": 22.0
+   "ground_fF": 3.389,
+   "coupling_fF": 4.66
   },
   "mo0": {
-   "ground_fF": 10.074,
-   "coupling_fF": 23.29
+   "ground_fF": 2.339,
+   "coupling_fF": 4.184
   },
   "XMC0.n": {
-   "ground_fF": 10.373,
-   "coupling_fF": 17.116
+   "ground_fF": 3.268,
+   "coupling_fF": 4.053
   },
   "dr0": {
-   "ground_fF": 10.396,
-   "coupling_fF": 26.95
+   "ground_fF": 2.482,
+   "coupling_fF": 5.599
   },
   "XRF0.clkb": {
-   "ground_fF": 26.388,
-   "coupling_fF": 59.528
+   "ground_fF": 8.175,
+   "coupling_fF": 18.416
   },
   "XRF0.a": {
-   "ground_fF": 15.929,
-   "coupling_fF": 37.934
+   "ground_fF": 5.136,
+   "coupling_fF": 11.275
   },
   "XRF0.b": {
-   "ground_fF": 16.042,
-   "coupling_fF": 35.56
+   "ground_fF": 3.766,
+   "coupling_fF": 7.593
   },
   "XRF0.c1": {
-   "ground_fF": 10.64,
-   "coupling_fF": 22.96
+   "ground_fF": 3.625,
+   "coupling_fF": 6.715
   },
   "XRF0.c": {
-   "ground_fF": 16.443,
-   "coupling_fF": 35.89
+   "ground_fF": 5.246,
+   "coupling_fF": 11.163
   },
   "r0b": {
-   "ground_fF": 10.819,
-   "coupling_fF": 26.562
+   "ground_fF": 2.365,
+   "coupling_fF": 4.58
   },
   "XDO0.n": {
-   "ground_fF": 11.034,
-   "coupling_fF": 22.758
+   "ground_fF": 2.49,
+   "coupling_fF": 3.591
   },
   "dac0": {
-   "ground_fF": 16.423,
-   "coupling_fF": 34.974
+   "ground_fF": 4.282,
+   "coupling_fF": 7.481
   },
   "upb0": {
-   "ground_fF": 34.733,
-   "coupling_fF": 84.831
+   "ground_fF": 26.369,
+   "coupling_fF": 102.618
   },
   "dn0": {
-   "ground_fF": 34.99,
-   "coupling_fF": 78.653
+   "ground_fF": 26.716,
+   "coupling_fF": 95.436
   },
   "setn1": {
-   "ground_fF": 11.524,
-   "coupling_fF": 29.055
+   "ground_fF": 2.621,
+   "coupling_fF": 5.83
   },
   "XMA1.n": {
-   "ground_fF": 11.432,
-   "coupling_fF": 22.357
+   "ground_fF": 2.978,
+   "coupling_fF": 4.912
   },
   "ma1": {
-   "ground_fF": 11.646,
-   "coupling_fF": 33.488
+   "ground_fF": 3.282,
+   "coupling_fF": 7.309
   },
   "r1": {
-   "ground_fF": 25.184,
-   "coupling_fF": 56.78
+   "ground_fF": 7.916,
+   "coupling_fF": 21.239
   },
   "XMB1.n": {
-   "ground_fF": 11.702,
-   "coupling_fF": 24.259
+   "ground_fF": 3.338,
+   "coupling_fF": 3.868
   },
   "mb1": {
-   "ground_fF": 11.587,
-   "coupling_fF": 20.798
+   "ground_fF": 2.233,
+   "coupling_fF": 3.156
   },
   "XMO1.n": {
-   "ground_fF": 11.933,
-   "coupling_fF": 24.342
+   "ground_fF": 3.389,
+   "coupling_fF": 4.186
   },
   "mo1": {
-   "ground_fF": 11.982,
-   "coupling_fF": 26.043
+   "ground_fF": 2.449,
+   "coupling_fF": 4.366
   },
   "XMC1.n": {
-   "ground_fF": 12.062,
-   "coupling_fF": 24.888
+   "ground_fF": 3.158,
+   "coupling_fF": 4.154
   },
   "dr1": {
-   "ground_fF": 12.195,
-   "coupling_fF": 34.203
+   "ground_fF": 2.482,
+   "coupling_fF": 5.897
   },
   "XRF1.clkb": {
-   "ground_fF": 30.884,
-   "coupling_fF": 71.732
+   "ground_fF": 8.175,
+   "coupling_fF": 18.426
   },
   "XRF1.a": {
-   "ground_fF": 18.627,
-   "coupling_fF": 43.12
+   "ground_fF": 5.136,
+   "coupling_fF": 10.864
   },
   "XRF1.b": {
-   "ground_fF": 18.85,
-   "coupling_fF": 39.028
+   "ground_fF": 3.876,
+   "coupling_fF": 7.877
   },
   "XRF1.c1": {
-   "ground_fF": 12.438,
-   "coupling_fF": 26.444
+   "ground_fF": 3.625,
+   "coupling_fF": 6.715
   },
   "XRF1.c": {
-   "ground_fF": 19.032,
-   "coupling_fF": 45.199
+   "ground_fF": 5.136,
+   "coupling_fF": 11.072
   },
   "r1b": {
-   "ground_fF": 12.618,
-   "coupling_fF": 31.486
+   "ground_fF": 2.365,
+   "coupling_fF": 4.58
   },
   "XDO1.n": {
-   "ground_fF": 12.833,
-   "coupling_fF": 24.005
+   "ground_fF": 2.49,
+   "coupling_fF": 3.344
   },
   "dac1": {
-   "ground_fF": 19.231,
-   "coupling_fF": 34.562
+   "ground_fF": 4.121,
+   "coupling_fF": 6.695
   },
   "upb1": {
-   "ground_fF": 31.847,
-   "coupling_fF": 81.823
+   "ground_fF": 23.753,
+   "coupling_fF": 86.114
   },
   "dn1": {
-   "ground_fF": 32.104,
-   "coupling_fF": 83.433
+   "ground_fF": 24.1,
+   "coupling_fF": 83.592
   },
   "setn2": {
-   "ground_fF": 13.323,
-   "coupling_fF": 34.665
+   "ground_fF": 2.621,
+   "coupling_fF": 6.117
   },
   "XMA2.n": {
-   "ground_fF": 13.231,
-   "coupling_fF": 24.283
+   "ground_fF": 2.798,
+   "coupling_fF": 4.661
   },
   "ma2": {
-   "ground_fF": 13.554,
-   "coupling_fF": 39.447
+   "ground_fF": 3.212,
+   "coupling_fF": 7.349
   },
   "r2": {
-   "ground_fF": 28.89,
-   "coupling_fF": 65.063
+   "ground_fF": 7.665,
+   "coupling_fF": 21.095
   },
   "XMB2.n": {
-   "ground_fF": 13.501,
-   "coupling_fF": 28.346
+   "ground_fF": 3.158,
+   "coupling_fF": 3.68
   },
   "mb2": {
-   "ground_fF": 13.495,
-   "coupling_fF": 24.169
+   "ground_fF": 2.343,
+   "coupling_fF": 3.38
   },
   "XMO2.n": {
-   "ground_fF": 13.732,
-   "coupling_fF": 30.174
+   "ground_fF": 3.21,
+   "coupling_fF": 4.285
   },
   "mo2": {
-   "ground_fF": 13.671,
-   "coupling_fF": 32.465
+   "ground_fF": 2.339,
+   "coupling_fF": 4.452
   },
   "XMC2.n": {
-   "ground_fF": 13.861,
-   "coupling_fF": 28.522
+   "ground_fF": 2.978,
+   "coupling_fF": 4.101
   },
   "dr2": {
-   "ground_fF": 13.994,
-   "coupling_fF": 39.312
+   "ground_fF": 2.482,
+   "coupling_fF": 5.897
   },
   "XRF2.clkb": {
-   "ground_fF": 35.381,
-   "coupling_fF": 86.305
+   "ground_fF": 7.726,
+   "coupling_fF": 18.201
   },
   "XRF2.a": {
-   "ground_fF": 21.434,
-   "coupling_fF": 47.259
+   "ground_fF": 4.976,
+   "coupling_fF": 10.618
   },
   "XRF2.b": {
-   "ground_fF": 21.548,
-   "coupling_fF": 41.122
+   "ground_fF": 3.876,
+   "coupling_fF": 7.315
   },
   "XRF2.c1": {
-   "ground_fF": 14.237,
-   "coupling_fF": 26.882
+   "ground_fF": 3.265,
+   "coupling_fF": 6.077
   },
   "XRF2.c": {
-   "ground_fF": 21.73,
-   "coupling_fF": 50.264
+   "ground_fF": 4.867,
+   "coupling_fF": 9.671
   },
   "r2b": {
-   "ground_fF": 14.417,
-   "coupling_fF": 36.41
+   "ground_fF": 2.365,
+   "coupling_fF": 4.58
   },
   "XDO2.n": {
-   "ground_fF": 14.632,
-   "coupling_fF": 30.496
+   "ground_fF": 2.49,
+   "coupling_fF": 3.591
   },
   "dac2": {
-   "ground_fF": 21.819,
-   "coupling_fF": 43.029
+   "ground_fF": 4.012,
+   "coupling_fF": 6.973
   },
   "upb2": {
-   "ground_fF": 29.07,
-   "coupling_fF": 81.971
+   "ground_fF": 21.245,
+   "coupling_fF": 71.706
   },
   "dn2": {
-   "ground_fF": 29.327,
-   "coupling_fF": 84.092
+   "ground_fF": 21.593,
+   "coupling_fF": 70.038
   },
   "setn3": {
-   "ground_fF": 15.231,
-   "coupling_fF": 35.459
+   "ground_fF": 2.73,
+   "coupling_fF": 6.402
   },
   "XMA3.n": {
-   "ground_fF": 15.03,
-   "coupling_fF": 23.051
+   "ground_fF": 2.798,
+   "coupling_fF": 4.298
   },
   "ma3": {
-   "ground_fF": 15.353,
-   "coupling_fF": 37.12
+   "ground_fF": 3.212,
+   "coupling_fF": 6.37
   },
   "r3": {
-   "ground_fF": 32.378,
-   "coupling_fF": 59.573
+   "ground_fF": 7.556,
+   "coupling_fF": 19.211
   },
   "XMB3.n": {
-   "ground_fF": 15.3,
-   "coupling_fF": 32.422
+   "ground_fF": 3.158,
+   "coupling_fF": 3.64
   },
   "mb3": {
-   "ground_fF": 15.184,
-   "coupling_fF": 27.764
+   "ground_fF": 2.233,
+   "coupling_fF": 3.156
   },
   "XMO3.n": {
-   "ground_fF": 15.531,
-   "coupling_fF": 34.348
+   "ground_fF": 3.21,
+   "coupling_fF": 4.343
   },
   "mo3": {
-   "ground_fF": 15.47,
-   "coupling_fF": 36.031
+   "ground_fF": 2.339,
+   "coupling_fF": 4.452
   },
   "XMC3.n": {
-   "ground_fF": 15.659,
-   "coupling_fF": 32.088
+   "ground_fF": 2.978,
+   "coupling_fF": 4.101
   },
   "dr3": {
-   "ground_fF": 15.902,
-   "coupling_fF": 41.176
+   "ground_fF": 2.591,
+   "coupling_fF": 6.042
   },
   "XRF3.clkb": {
-   "ground_fF": 39.987,
-   "coupling_fF": 92.899
+   "ground_fF": 7.835,
+   "coupling_fF": 17.965
   },
   "XRF3.a": {
-   "ground_fF": 24.023,
-   "coupling_fF": 55.728
+   "ground_fF": 4.867,
+   "coupling_fF": 10.383
   },
   "XRF3.b": {
-   "ground_fF": 24.137,
-   "coupling_fF": 52.699
+   "ground_fF": 3.766,
+   "coupling_fF": 7.593
   },
   "XRF3.c1": {
-   "ground_fF": 16.036,
-   "coupling_fF": 33.411
+   "ground_fF": 3.265,
+   "coupling_fF": 6.418
   },
   "XRF3.c": {
-   "ground_fF": 24.537,
-   "coupling_fF": 54.862
+   "ground_fF": 4.976,
+   "coupling_fF": 10.262
   },
   "r3b": {
-   "ground_fF": 16.216,
-   "coupling_fF": 38.062
+   "ground_fF": 2.365,
+   "coupling_fF": 4.24
   },
   "XDO3.n": {
-   "ground_fF": 16.43,
-   "coupling_fF": 34.352
+   "ground_fF": 2.49,
+   "coupling_fF": 3.591
   },
   "dac3": {
-   "ground_fF": 24.517,
-   "coupling_fF": 47.037
+   "ground_fF": 4.012,
+   "coupling_fF": 6.973
   },
   "upb3": {
-   "ground_fF": 26.293,
-   "coupling_fF": 78.398
+   "ground_fF": 18.738,
+   "coupling_fF": 56.681
   },
   "dn3": {
-   "ground_fF": 26.55,
-   "coupling_fF": 69.246
+   "ground_fF": 19.086,
+   "coupling_fF": 50.388
   },
   "outn": {
-   "ground_fF": 56.546,
-   "coupling_fF": 161.718
+   "ground_fF": 27.946,
+   "coupling_fF": 74.013
   },
   "outnb": {
-   "ground_fF": 16.788,
-   "coupling_fF": 45.909
+   "ground_fF": 2.398,
+   "coupling_fF": 5.061
   },
   "outp": {
-   "ground_fF": 56.995,
-   "coupling_fF": 167.743
+   "ground_fF": 28.665,
+   "coupling_fF": 76.713
   },
   "outpb": {
-   "ground_fF": 17.016,
-   "coupling_fF": 42.353
+   "ground_fF": 2.806,
+   "coupling_fF": 6.19
   },
   "compb": {
-   "ground_fF": 17.092,
-   "coupling_fF": 33.474
+   "ground_fF": 2.972,
+   "coupling_fF": 4.016
   },
   "vss": {
-   "ground_fF": 308.102,
-   "coupling_fF": 384.5
+   "ground_fF": 1356.306,
+   "coupling_fF": 1943.951
   },
   "vdd": {
-   "ground_fF": 320.016,
-   "coupling_fF": 367.915
+   "ground_fF": 220.726,
+   "coupling_fF": 328.763
   },
   "tail": {
-   "ground_fF": 26.27,
-   "coupling_fF": 62.283
+   "ground_fF": 11.7,
+   "coupling_fF": 25.795
   },
   "p": {
-   "ground_fF": 28.041,
-   "coupling_fF": 80.954
+   "ground_fF": 13.741,
+   "coupling_fF": 40.154
   },
   "vcm": {
-   "ground_fF": 23.688,
-   "coupling_fF": 60.319
+   "ground_fF": 15.323,
+   "coupling_fF": 44.272
   },
   "q": {
-   "ground_fF": 28.346,
-   "coupling_fF": 82.347
+   "ground_fF": 14.047,
+   "coupling_fF": 40.139
   },
   "top": {
-   "ground_fF": 28.039,
-   "coupling_fF": 66.205
+   "ground_fF": 21.924,
+   "coupling_fF": 42.873
   },
   "vref": {
-   "ground_fF": 37.244,
-   "coupling_fF": 76.786
+   "ground_fF": 20.156,
+   "coupling_fF": 44.403
   },
   "b0": {
-   "ground_fF": 33.077,
-   "coupling_fF": 82.396
+   "ground_fF": 21.071,
+   "coupling_fF": 51.949
   },
   "b1": {
-   "ground_fF": 33.919,
-   "coupling_fF": 79.079
+   "ground_fF": 22.182,
+   "coupling_fF": 51.328
   },
   "b2": {
-   "ground_fF": 37.06,
-   "coupling_fF": 88.933
+   "ground_fF": 25.593,
+   "coupling_fF": 61.225
   },
   "b3": {
-   "ground_fF": 42.768,
-   "coupling_fF": 104.706
+   "ground_fF": 31.571,
+   "coupling_fF": 77.324
   },
   "bt": {
-   "ground_fF": 25.074,
-   "coupling_fF": 60.032
+   "ground_fF": 17.834,
+   "coupling_fF": 44.698
   },
   "vin": {
-   "ground_fF": 57.525,
-   "coupling_fF": 132.505
+   "ground_fF": 39.313,
+   "coupling_fF": 87.052
   }
  },
  "coupling_all_fF": [
   [
    "XDO0.n",
+   "comp",
+   0.0797
+  ],
+  [
+   "XDO0.n",
    "dac0",
-   12.015
+   1.3002
   ],
   [
    "XDO0.n",
    "r0",
-   7.9833
+   0.9694
   ],
   [
    "XDO0.n",
    "setb0",
-   2.0453
+   0.286
   ],
   [
    "XDO0.n",
    "vdd",
-   0.1883
+   0.1758
   ],
   [
    "XDO0.n",
    "vss",
-   0.4
+   0.7801
+  ],
+  [
+   "XDO1.n",
+   "comp",
+   0.0797
   ],
   [
    "XDO1.n",
    "dac1",
-   11.6491
+   1.0529
   ],
   [
    "XDO1.n",
    "r1",
-   9.694
+   0.9694
   ],
   [
    "XDO1.n",
    "setb1",
-   1.9353
+   0.286
   ],
   [
    "XDO1.n",
    "vdd",
-   0.1883
+   0.1758
   ],
   [
    "XDO1.n",
    "vss",
-   0.4
+   0.7801
+  ],
+  [
+   "XDO2.n",
+   "comp",
+   0.0797
   ],
   [
    "XDO2.n",
    "dac2",
-   16.5265
+   1.3002
   ],
   [
    "XDO2.n",
    "r2",
-   11.4048
+   0.9694
   ],
   [
    "XDO2.n",
    "setb2",
-   1.8254
+   0.286
   ],
   [
    "XDO2.n",
    "vdd",
-   0.1883
+   0.1758
   ],
   [
    "XDO2.n",
    "vss",
-   0.4
+   0.7801
+  ],
+  [
+   "XDO3.n",
+   "comp",
+   0.0797
   ],
   [
    "XDO3.n",
    "dac3",
-   18.7822
+   1.3002
   ],
   [
    "XDO3.n",
    "r3",
-   13.1155
+   0.9694
   ],
   [
    "XDO3.n",
    "setb3",
-   1.7154
+   0.286
   ],
   [
    "XDO3.n",
    "vdd",
-   0.1883
+   0.1758
   ],
   [
    "XDO3.n",
    "vss",
-   0.4
-  ],
-  [
-   "XMA0.n",
-   "clkc",
-   0.0639
+   0.7801
   ],
   [
    "XMA0.n",
    "comp",
-   2.6496
+   0.3555
   ],
   [
    "XMA0.n",
    "ma0",
-   8.4356
+   1.6172
   ],
   [
    "XMA0.n",
    "r0",
-   1.9191
+   0.4046
   ],
   [
    "XMA0.n",
    "setb0",
-   6.513
+   1.5394
   ],
   [
    "XMA0.n",
-   "setn0",
+   "setb1",
    0.0922
   ],
   [
    "XMA0.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XMA0.n",
    "vss",
-   0.2073
+   0.625
   ],
   [
    "XMA1.n",
    "comp",
-   2.4722
-  ],
-  [
-   "XMA1.n",
-   "dn0",
-   0.0922
+   0.3555
   ],
   [
    "XMA1.n",
    "ma1",
-   10.2784
+   1.6172
   ],
   [
    "XMA1.n",
    "r1",
-   2.3321
+   0.4046
   ],
   [
    "XMA1.n",
    "setb1",
-   6.1709
+   1.4605
   ],
   [
    "XMA1.n",
    "setn1",
-   0.2583
-  ],
-  [
-   "XMA1.n",
-   "upb0",
-   0.0639
+   0.0808
   ],
   [
    "XMA1.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XMA1.n",
    "vss",
-   0.2073
+   0.625
   ],
   [
    "XMA2.n",
    "comp",
-   2.4722
-  ],
-  [
-   "XMA2.n",
-   "dn1",
-   0.0922
+   0.4352
   ],
   [
    "XMA2.n",
    "ma2",
-   12.1212
+   1.4329
   ],
   [
    "XMA2.n",
    "r2",
-   2.745
+   0.3633
   ],
   [
    "XMA2.n",
    "setb2",
-   5.8287
+   1.3683
   ],
   [
    "XMA2.n",
    "setn2",
-   0.2583
-  ],
-  [
-   "XMA2.n",
-   "upb1",
-   0.0639
+   0.0808
   ],
   [
    "XMA2.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XMA2.n",
    "vss",
-   0.2073
+   0.6125
   ],
   [
    "XMA3.n",
    "comp",
-   2.4722
-  ],
-  [
-   "XMA3.n",
-   "dn2",
-   0.0922
+   0.4352
   ],
   [
    "XMA3.n",
    "ma3",
-   13.964
+   1.4329
   ],
   [
    "XMA3.n",
    "setb3",
-   5.4866
+   1.3683
   ],
   [
    "XMA3.n",
    "setn3",
-   0.2583
-  ],
-  [
-   "XMA3.n",
-   "upb2",
-   0.0639
+   0.0808
   ],
   [
    "XMA3.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XMA3.n",
    "vss",
-   0.2073
+   0.6125
+  ],
+  [
+   "XMB0.n",
+   "clk",
+   0.0797
   ],
   [
    "XMB0.n",
@@ -1032,27 +1021,32 @@
   [
    "XMB0.n",
    "mb0",
-   8.7401
+   1.0924
   ],
   [
    "XMB0.n",
    "r0",
-   2.7321
+   0.4655
   ],
   [
    "XMB0.n",
    "setn0",
-   7.698
+   1.0262
   ],
   [
    "XMB0.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XMB0.n",
    "vss",
-   0.2073
+   0.6502
+  ],
+  [
+   "XMB1.n",
+   "clk",
+   0.0797
   ],
   [
    "XMB1.n",
@@ -1062,27 +1056,27 @@
   [
    "XMB1.n",
    "mb1",
-   10.5829
+   1.0924
   ],
   [
    "XMB1.n",
    "r1",
-   3.2819
+   0.4655
   ],
   [
    "XMB1.n",
    "setn1",
-   9.4942
+   1.0262
   ],
   [
    "XMB1.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XMB1.n",
    "vss",
-   0.2073
+   0.6502
   ],
   [
    "XMB2.n",
@@ -1092,27 +1086,27 @@
   [
    "XMB2.n",
    "mb2",
-   12.3977
+   1.0644
   ],
   [
    "XMB2.n",
    "r2",
-   3.8317
+   0.4105
   ],
   [
    "XMB2.n",
    "setn2",
-   11.2049
+   1.0262
   ],
   [
    "XMB2.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XMB2.n",
    "vss",
-   0.2073
+   0.6376
   ],
   [
    "XMB3.n",
@@ -1122,302 +1116,307 @@
   [
    "XMB3.n",
    "mb3",
-   14.2685
+   1.0924
   ],
   [
    "XMB3.n",
    "r3",
-   4.3815
+   0.4105
   ],
   [
    "XMB3.n",
    "setn3",
-   12.9157
+   1.0262
   ],
   [
    "XMB3.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XMB3.n",
    "vss",
-   0.2073
+   0.6376
   ],
   [
    "XMC0.n",
    "clk",
-   0.8374
+   0.4326
   ],
   [
    "XMC0.n",
    "dr0",
-   6.9364
+   0.7664
   ],
   [
    "XMC0.n",
    "mo0",
-   6.4075
+   0.827
+  ],
+  [
+   "XMC0.n",
+   "r0",
+   0.1806
   ],
   [
    "XMC0.n",
    "s0n",
-   2.3072
+   0.5079
   ],
   [
    "XMC0.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XMC0.n",
    "vss",
-   0.1211
+   0.9453
   ],
   [
    "XMC1.n",
    "clk",
-   0.8374
+   0.4326
   ],
   [
    "XMC1.n",
    "dr1",
-   10.9234
+   1.0644
   ],
   [
    "XMC1.n",
    "mo1",
-   10.093
+   1.0262
+  ],
+  [
+   "XMC1.n",
+   "r1",
+   0.0922
   ],
   [
    "XMC1.n",
    "s0n",
-   2.3072
+   0.5079
   ],
   [
    "XMC1.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XMC1.n",
    "vss",
-   0.2073
+   0.6376
   ],
   [
    "XMC2.n",
    "clk",
-   0.8374
+   0.3913
   ],
   [
    "XMC2.n",
    "dr2",
-   12.7662
+   1.0644
   ],
   [
    "XMC2.n",
    "mo2",
-   11.872
+   1.0945
+  ],
+  [
+   "XMC2.n",
+   "r2",
+   0.0922
   ],
   [
    "XMC2.n",
    "s0n",
-   2.3072
+   0.4529
   ],
   [
    "XMC2.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XMC2.n",
    "vss",
-   0.2073
+   0.625
   ],
   [
    "XMC3.n",
    "clk",
-   0.8374
+   0.3913
   ],
   [
    "XMC3.n",
    "dr3",
-   14.609
+   1.0644
   ],
   [
    "XMC3.n",
    "mo3",
-   13.5827
+   1.0945
+  ],
+  [
+   "XMC3.n",
+   "r3",
+   0.0922
   ],
   [
    "XMC3.n",
    "s0n",
-   2.3072
+   0.4529
   ],
   [
    "XMC3.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XMC3.n",
    "vss",
-   0.2073
+   0.625
+  ],
+  [
+   "XMO0.n",
+   "clk",
+   0.0797
   ],
   [
    "XMO0.n",
    "ma0",
-   7.8978
+   1.6537
   ],
   [
    "XMO0.n",
    "mb0",
-   2.6527
+   0.3436
   ],
   [
    "XMO0.n",
    "mo0",
-   8.8849
-  ],
-  [
-   "XMO0.n",
-   "r0",
-   0.0639
+   1.0529
   ],
   [
    "XMO0.n",
    "s0n",
-   1.7872
+   0.4739
   ],
   [
    "XMO0.n",
    "vdd",
-   0.1883
+   0.1758
   ],
   [
    "XMO0.n",
    "vss",
-   0.4
+   0.8429
+  ],
+  [
+   "XMO1.n",
+   "clk",
+   0.0797
   ],
   [
    "XMO1.n",
    "ma1",
-   9.6085
+   1.6537
   ],
   [
    "XMO1.n",
    "mb1",
-   3.2025
+   0.3436
   ],
   [
    "XMO1.n",
    "mo1",
-   10.7277
-  ],
-  [
-   "XMO1.n",
-   "r1",
-   0.0639
+   1.0529
   ],
   [
    "XMO1.n",
    "vdd",
-   0.1883
+   0.1758
   ],
   [
    "XMO1.n",
    "vss",
-   0.4
+   0.8429
   ],
   [
    "XMO2.n",
    "ma2",
-   11.3192
+   1.4826
   ],
   [
    "XMO2.n",
    "mb2",
-   3.6947
+   0.286
   ],
   [
    "XMO2.n",
    "mo2",
-   12.5705
-  ],
-  [
-   "XMO2.n",
-   "r2",
-   0.0639
+   1.0529
   ],
   [
    "XMO2.n",
    "s0n",
-   1.7872
+   0.4326
   ],
   [
    "XMO2.n",
    "vdd",
-   0.1883
+   0.1758
   ],
   [
    "XMO2.n",
    "vss",
-   0.4
+   0.8303
   ],
   [
    "XMO3.n",
    "ma3",
-   13.0299
+   1.4826
   ],
   [
    "XMO3.n",
    "mb3",
-   4.3021
+   0.3436
   ],
   [
    "XMO3.n",
    "mo3",
-   14.4133
-  ],
-  [
-   "XMO3.n",
-   "r3",
-   0.0639
+   1.0529
   ],
   [
    "XMO3.n",
    "s0n",
-   1.7872
+   0.4326
   ],
   [
    "XMO3.n",
    "vdd",
-   0.1883
+   0.1758
   ],
   [
    "XMO3.n",
    "vss",
-   0.4
+   0.8303
   ],
   [
    "XN.XI2.n",
    "XN.q0n",
-   0.2593
+   0.3213
   ],
   [
    "XN.XI2.n",
    "XN.q1n",
-   1.1117
+   1.5394
   ],
   [
    "XN.XI2.n",
    "XN.q2n",
-   0.2583
-  ],
-  [
-   "XN.XI2.n",
-   "XN.rstn",
-   0.0639
+   0.1605
   ],
   [
    "XN.XI2.n",
@@ -1427,12 +1426,7 @@
   [
    "XN.XI2.n",
    "q0",
-   0.2455
-  ],
-  [
-   "XN.XI2.n",
-   "q2",
-   0.0922
+   0.3005
   ],
   [
    "XN.XI2.n",
@@ -1442,32 +1436,32 @@
   [
    "XN.XI2.n",
    "vss",
-   0.2073
+   0.6753
   ],
   [
    "XN.XI3.n",
    "XN.q0n",
-   0.273
+   0.3555
   ],
   [
    "XN.XI3.n",
    "XN.q2n",
-   0.0639
+   0.0922
   ],
   [
    "XN.XI3.n",
    "XN.t2",
-   0.2583
+   0.0808
   ],
   [
    "XN.XI3.n",
    "XN.t3",
-   1.8015
+   2.3543
   ],
   [
    "XN.XI3.n",
    "q1",
-   1.0387
+   1.3809
   ],
   [
    "XN.XI3.n",
@@ -1477,312 +1471,307 @@
   [
    "XN.XI3.n",
    "vss",
-   0.2073
+   0.6753
   ],
   [
    "XN.XI4.n",
    "XN.q2n",
-   0.3832
+   0.6074
   ],
   [
    "XN.XI4.n",
    "XN.t2",
-   1.5681
+   1.4826
   ],
   [
    "XN.XI4.n",
    "XN.t3",
-   0.5334
+   0.6708
   ],
   [
    "XN.XI4.n",
    "XN.x1",
-   2.0664
+   1.6057
   ],
   [
    "XN.XI4.n",
    "vdd",
-   0.3658
+   0.1758
   ],
   [
    "XN.XI4.n",
    "vss",
-   0.4
+   0.868
   ],
   [
    "XN.XI5.n",
    "XN.q0n",
-   0.2593
+   0.3213
+  ],
+  [
+   "XN.XI5.n",
+   "XN.rstn",
+   0.0922
   ],
   [
    "XN.XI5.n",
    "XN.t5",
-   2.4465
+   2.17
   ],
   [
    "XN.XI5.n",
    "XN.x1g",
-   0.2583
+   0.0808
   ],
   [
    "XN.XI5.n",
    "q0",
-   0.2455
+   0.3005
   ],
   [
    "XN.XI5.n",
    "q1",
-   1.0387
+   1.3809
   ],
   [
    "XN.XI5.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XN.XI5.n",
    "vss",
-   0.2073
+   0.6627
   ],
   [
    "XN.XI6.n",
    "XN.q0n",
-   0.273
+   0.3555
+  ],
+  [
+   "XN.XI6.n",
+   "XN.rstn",
+   0.1806
   ],
   [
    "XN.XI6.n",
    "XN.t5",
-   1.0072
+   0.7056
   ],
   [
    "XN.XI6.n",
    "XN.t6",
-   1.9721
-  ],
-  [
-   "XN.XI6.n",
-   "XN.x1g",
-   0.1209
+   1.6175
   ],
   [
    "XN.XI6.n",
    "q2",
-   1.0309
+   1.2904
   ],
   [
    "XN.XI6.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XN.XI6.n",
    "vss",
-   0.1211
+   0.9704
   ],
   [
    "XN.XI7.n",
    "XN.rstn",
-   0.3419
+   0.5661
   ],
   [
    "XN.XI7.n",
    "XN.t5",
-   0.7258
+   0.6159
   ],
   [
    "XN.XI7.n",
    "XN.t6",
-   2.5667
+   2.0535
   ],
   [
    "XN.XI7.n",
    "XN.x2",
-   2.8036
+   2.1586
   ],
   [
    "XN.XI7.n",
    "vdd",
-   0.1883
+   0.1758
   ],
   [
    "XN.XI7.n",
    "vss",
-   0.4
+   0.8554
   ],
   [
    "XN.XI8.n",
    "XN.q2n",
-   0.4254
+   0.6178
   ],
   [
    "XN.XI8.n",
    "XN.x1",
-   2.1209
+   1.6077
   ],
   [
    "XN.XI8.n",
    "XN.x1g",
-   2.2622
+   1.6172
   ],
   [
    "XN.XI8.n",
    "q0",
-   0.2387
+   0.28
   ],
   [
    "XN.XI8.n",
    "vdd",
-   0.4324
+   0.3685
   ],
   [
    "XN.XI8.n",
    "vss",
-   0.2073
+   0.6753
   ],
   [
    "XN.XR0.n",
    "XN.q0n",
-   0.9406
+   1.1972
   ],
   [
    "XN.XR0.n",
    "XN.rstn",
-   0.7124
+   1.129
   ],
   [
    "XN.XR0.n",
    "XN.x2",
-   0.2583
+   0.1479
   ],
   [
    "XN.XR0.n",
    "d0",
-   2.9993
+   1.2486
   ],
   [
    "XN.XR0.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XN.XR0.n",
    "vss",
-   0.2073
+   0.6627
   ],
   [
    "XN.XR1.n",
    "XN.rstn",
-   0.383
+   0.6551
   ],
   [
    "XN.XR1.n",
    "XN.x1g",
-   2.2237
+   1.5394
   ],
   [
    "XN.XR1.n",
    "XN.x2",
-   0.0639
+   0.0797
   ],
   [
    "XN.XR1.n",
    "d0",
-   0.2583
+   0.0808
   ],
   [
    "XN.XR1.n",
    "d1",
-   3.1836
+   1.6172
   ],
   [
    "XN.XR1.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XN.XR1.n",
    "vss",
-   0.2073
+   0.6627
   ],
   [
    "XN.XR2.n",
    "XN.rstn",
-   0.3704
+   0.5629
   ],
   [
    "XN.XR2.n",
    "XN.x2",
-   2.7369
+   2.0526
   ],
   [
    "XN.XR2.n",
    "clk",
-   0.7836
-  ],
-  [
-   "XN.XR2.n",
-   "d0",
-   0.0639
-  ],
-  [
-   "XN.XR2.n",
-   "d1",
-   0.19
+   0.5285
   ],
   [
    "XN.XR2.n",
    "d2",
-   3.3679
+   1.9858
   ],
   [
    "XN.XR2.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XN.XR2.n",
    "vss",
-   0.2073
+   0.6627
   ],
   [
    "XN.q0n",
    "XN.q1n",
-   0.6417
+   0.3942
   ],
   [
    "XN.q0n",
    "XN.rstn",
-   0.7047
+   0.8664
   ],
   [
    "XN.q0n",
    "XN.t2",
-   0.309
+   0.403
   ],
   [
    "XN.q0n",
    "XN.t5",
-   0.309
+   0.403
   ],
   [
    "XN.q0n",
    "XN.x2",
-   0.1841
+   0.2408
   ],
   [
    "XN.q0n",
    "q0",
-   5.4881
+   2.9631
   ],
   [
    "XN.q0n",
    "q1",
-   5.704
+   3.371
   ],
   [
    "XN.q0n",
    "q2",
-   0.7047
+   0.8664
   ],
   [
    "XN.q0n",
@@ -1792,37 +1781,37 @@
   [
    "XN.q0n",
    "vss",
-   2.6439
+   10.3215
   ],
   [
    "XN.q1n",
    "XN.q2n",
-   0.2219
+   0.3164
   ],
   [
    "XN.q1n",
    "XN.rstn",
-   0.5825
+   0.4705
   ],
   [
    "XN.q1n",
    "q0",
-   0.8503
+   0.7586
   ],
   [
    "XN.q1n",
    "q1",
-   1.4683
+   1.3721
   ],
   [
    "XN.q1n",
    "q2",
-   0.104
+   0.1578
   ],
   [
    "XN.q1n",
    "rst",
-   0.4065
+   0.5404
   ],
   [
    "XN.q1n",
@@ -1832,32 +1821,27 @@
   [
    "XN.q1n",
    "vss",
-   0.2759
+   1.7174
   ],
   [
    "XN.q2n",
    "XN.rstn",
-   1.2673
-  ],
-  [
-   "XN.q2n",
-   "XN.t2",
-   0.4492
+   1.4118
   ],
   [
    "XN.q2n",
    "XN.x1",
-   1.5061
+   1.5913
   ],
   [
    "XN.q2n",
    "q0",
-   0.2776
+   0.3403
   ],
   [
    "XN.q2n",
    "q2",
-   2.9619
+   1.3463
   ],
   [
    "XN.q2n",
@@ -1867,37 +1851,32 @@
   [
    "XN.q2n",
    "vss",
-   0.3007
+   4.1996
   ],
   [
    "XN.rstn",
    "XN.x1g",
-   0.9203
+   1.0819
   ],
   [
    "XN.rstn",
    "XN.x2",
-   1.3357
+   1.9322
   ],
   [
    "XN.rstn",
    "d0",
-   0.428
-  ],
-  [
-   "XN.rstn",
-   "q1",
-   1.6286
+   0.403
   ],
   [
    "XN.rstn",
    "q2",
-   5.8343
+   3.0208
   ],
   [
    "XN.rstn",
    "rst",
-   0.9083
+   1.3338
   ],
   [
    "XN.rstn",
@@ -1907,257 +1886,267 @@
   [
    "XN.rstn",
    "vss",
-   0.3627
+   11.6222
   ],
   [
    "XN.t2",
    "XN.t3",
-   1.237
+   1.0126
   ],
   [
    "XN.t2",
    "q1",
-   0.2093
+   0.7215
   ],
   [
    "XN.t2",
    "q2",
-   0.2941
+   0.4366
   ],
   [
    "XN.t2",
    "vdd",
-   0.5742
+   0.4742
   ],
   [
    "XN.t2",
    "vss",
-   0.2759
+   2.2845
   ],
   [
    "XN.t3",
    "vdd",
-   1.1662
+   1.422
   ],
   [
    "XN.t3",
    "vss",
-   0.1955
+   1.0808
   ],
   [
    "XN.t5",
    "XN.t6",
-   2.4696
-  ],
-  [
-   "XN.t5",
-   "XN.x1g",
-   0.4103
+   2.2992
   ],
   [
    "XN.t5",
    "q2",
-   0.2849
+   0.3605
   ],
   [
    "XN.t5",
    "vdd",
-   0.3007
+   0.2881
   ],
   [
    "XN.t5",
    "vss",
-   0.2817
+   2.1674
   ],
   [
    "XN.t6",
    "vdd",
-   0.2759
+   0.3843
   ],
   [
    "XN.t6",
    "vss",
-   0.2759
+   0.9405
+  ],
+  [
+   "XN.x1",
+   "q1",
+   0.1335
+  ],
+  [
+   "XN.x1",
+   "q2",
+   0.1209
   ],
   [
    "XN.x1",
    "vdd",
-   0.3969
+   0.2634
   ],
   [
    "XN.x1",
    "vss",
-   0.2759
+   0.8777
   ],
   [
    "XN.x1g",
    "d0",
-   0.4677
+   0.2408
   ],
   [
    "XN.x1g",
    "q0",
-   0.2776
+   0.3403
   ],
   [
    "XN.x1g",
    "q1",
-   0.2093
+   1.4035
+  ],
+  [
+   "XN.x1g",
+   "q2",
+   1.1248
   ],
   [
    "XN.x1g",
    "vdd",
-   0.2759
+   0.2634
   ],
   [
    "XN.x1g",
    "vss",
-   0.2759
-  ],
-  [
-   "XN.x2",
-   "d0",
-   0.4429
+   5.3232
   ],
   [
    "XN.x2",
    "vdd",
-   0.2759
+   0.2634
   ],
   [
    "XN.x2",
    "vss",
-   0.2759
+   3.3477
   ],
   [
    "XO.XI10.n",
    "XO.a9",
-   4.8502
+   1.7355
   ],
   [
    "XO.XI10.n",
    "XO.q0b",
-   1.6074
+   0.6728
   ],
   [
    "XO.XI10.n",
    "XO.q1b",
-   1.2504
+   0.7245
+  ],
+  [
+   "XO.XI10.n",
+   "clk",
+   0.1806
   ],
   [
    "XO.XI10.n",
    "setb0",
-   5.2344
-  ],
-  [
-   "XO.XI10.n",
-   "setb1",
-   0.1209
+   1.7593
   ],
   [
    "XO.XI10.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XO.XI10.n",
    "vss",
-   0.1211
+   0.983
   ],
   [
    "XO.XI11.n",
    "XO.a11",
-   7.0535
+   1.8015
   ],
   [
    "XO.XI11.n",
    "XO.q1b",
-   1.58
+   0.6728
+  ],
+  [
+   "XO.XI11.n",
+   "clk",
+   0.0922
   ],
   [
    "XO.XI11.n",
    "q0",
-   0.2387
+   0.28
   ],
   [
    "XO.XI11.n",
    "q2",
-   1.3683
+   1.7105
   ],
   [
    "XO.XI11.n",
    "setb0",
-   0.2583
+   0.0683
   ],
   [
    "XO.XI11.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XO.XI11.n",
    "vss",
-   0.2073
+   0.6753
   ],
   [
    "XO.XI12.n",
    "XO.a11",
-   6.7398
+   1.7787
+  ],
+  [
+   "XO.XI12.n",
+   "clk",
+   0.0922
   ],
   [
    "XO.XI12.n",
    "eoc",
-   7.2378
+   1.0644
   ],
   [
    "XO.XI12.n",
    "q0",
-   0.233
+   0.288
   ],
   [
    "XO.XI12.n",
    "q1b",
-   1.0852
-  ],
-  [
-   "XO.XI12.n",
-   "setb0",
-   0.0639
+   0.4039
   ],
   [
    "XO.XI12.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XO.XI12.n",
    "vss",
-   0.2073
+   0.6753
   ],
   [
    "XO.XI3.n",
    "XO.a3",
-   4.2415
+   2.3267
   ],
   [
    "XO.XI3.n",
    "XO.q0b",
-   0.4553
+   0.2489
   ],
   [
    "XO.XI3.n",
    "XO.q1b",
-   1.7606
+   0.7404
   ],
   [
    "XO.XI3.n",
    "XO.q2b",
-   3.8646
+   1.6798
   ],
   [
    "XO.XI3.n",
    "q0",
-   0.2387
+   0.28
   ],
   [
    "XO.XI3.n",
@@ -2167,92 +2156,97 @@
   [
    "XO.XI3.n",
    "vss",
-   0.1211
+   1.0332
   ],
   [
    "XO.XI4.n",
    "XO.a3",
-   5.3712
+   2.9762
   ],
   [
    "XO.XI4.n",
    "XO.q0b",
-   1.3224
+   0.7726
   ],
   [
    "XO.XI4.n",
    "q0",
-   0.2455
-  ],
-  [
-   "XO.XI4.n",
-   "setb3",
-   5.7635
-  ],
-  [
-   "XO.XI4.n",
-   "vdd",
-   0.381
-  ],
-  [
-   "XO.XI4.n",
-   "vss",
-   0.2073
-  ],
-  [
-   "XO.XI5.n",
-   "XO.a5",
-   5.9478
-  ],
-  [
-   "XO.XI5.n",
-   "XO.q0b",
-   1.62
-  ],
-  [
-   "XO.XI5.n",
-   "XO.q2b",
-   4.9734
-  ],
-  [
-   "XO.XI5.n",
-   "q1",
-   0.28
-  ],
-  [
-   "XO.XI5.n",
-   "setb3",
-   0.2583
-  ],
-  [
-   "XO.XI5.n",
-   "vdd",
-   0.381
-  ],
-  [
-   "XO.XI5.n",
-   "vss",
-   0.2073
-  ],
-  [
-   "XO.XI6.n",
-   "XO.a5",
-   5.7134
-  ],
-  [
-   "XO.XI6.n",
-   "q1",
    0.3005
   ],
   [
+   "XO.XI4.n",
+   "setb3",
+   3.0915
+  ],
+  [
+   "XO.XI4.n",
+   "vdd",
+   0.381
+  ],
+  [
+   "XO.XI4.n",
+   "vss",
+   0.7255
+  ],
+  [
+   "XO.XI5.n",
+   "XO.a5",
+   3.0915
+  ],
+  [
+   "XO.XI5.n",
+   "XO.q0b",
+   0.93
+  ],
+  [
+   "XO.XI5.n",
+   "XO.q2b",
+   2.2362
+  ],
+  [
+   "XO.XI5.n",
+   "q1",
+   0.3626
+  ],
+  [
+   "XO.XI5.n",
+   "setb3",
+   0.1479
+  ],
+  [
+   "XO.XI5.n",
+   "vdd",
+   0.381
+  ],
+  [
+   "XO.XI5.n",
+   "vss",
+   0.7255
+  ],
+  [
+   "XO.XI6.n",
+   "XO.a5",
+   2.9762
+  ],
+  [
+   "XO.XI6.n",
+   "XO.q0b",
+   0.0922
+  ],
+  [
+   "XO.XI6.n",
+   "q1",
+   0.4105
+  ],
+  [
    "XO.XI6.n",
    "setb2",
-   6.1321
+   3.0915
   ],
   [
    "XO.XI6.n",
    "setb3",
-   0.0639
+   0.0797
   ],
   [
    "XO.XI6.n",
@@ -2262,32 +2256,37 @@
   [
    "XO.XI6.n",
    "vss",
-   0.2073
+   0.7255
   ],
   [
    "XO.XI7.n",
    "XO.a7",
-   6.3164
+   2.3543
+  ],
+  [
+   "XO.XI7.n",
+   "XO.q0b",
+   0.0922
   ],
   [
    "XO.XI7.n",
    "XO.q2b",
-   4.9608
+   2.2237
   ],
   [
    "XO.XI7.n",
    "q0",
-   0.2455
+   0.3005
   ],
   [
    "XO.XI7.n",
    "q1",
-   0.28
+   0.3626
   ],
   [
    "XO.XI7.n",
-   "setb2",
-   0.19
+   "setb3",
+   0.0797
   ],
   [
    "XO.XI7.n",
@@ -2297,32 +2296,37 @@
   [
    "XO.XI7.n",
    "vss",
-   0.2073
+   0.7255
   ],
   [
    "XO.XI8.n",
    "XO.a7",
-   6.0555
+   2.292
+  ],
+  [
+   "XO.XI8.n",
+   "XO.q0b",
+   0.0922
   ],
   [
    "XO.XI8.n",
    "XO.q1b",
-   1.2504
+   0.6103
   ],
   [
    "XO.XI8.n",
    "q1",
-   0.288
+   0.3979
   ],
   [
    "XO.XI8.n",
    "setb1",
-   6.5007
+   1.4329
   ],
   [
    "XO.XI8.n",
-   "setb2",
-   0.0639
+   "setb3",
+   0.0797
   ],
   [
    "XO.XI8.n",
@@ -2332,137 +2336,142 @@
   [
    "XO.XI8.n",
    "vss",
-   0.2073
+   0.7255
   ],
   [
    "XO.XI9.n",
    "XO.a9",
-   6.6849
+   2.3543
   ],
   [
    "XO.XI9.n",
    "XO.q0b",
-   1.271
+   0.5565
   ],
   [
    "XO.XI9.n",
    "XO.q1b",
-   1.5925
+   0.7525
+  ],
+  [
+   "XO.XI9.n",
+   "clk",
+   0.0922
   ],
   [
    "XO.XI9.n",
    "q2",
-   1.3809
+   1.723
   ],
   [
    "XO.XI9.n",
    "setb1",
-   0.2583
+   0.0808
   ],
   [
    "XO.XI9.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XO.XI9.n",
    "vss",
-   0.2073
+   0.6753
   ],
   [
    "XO.a11",
    "q0",
-   0.9096
-  ],
-  [
-   "XO.a11",
-   "setb0",
-   0.1335
-  ],
-  [
-   "XO.a11",
-   "vdd",
-   0.2759
-  ],
-  [
-   "XO.a11",
-   "vss",
-   0.2759
-  ],
-  [
-   "XO.a3",
-   "XO.q0b",
-   0.1335
-  ],
-  [
-   "XO.a3",
-   "XO.q1b",
-   0.0905
-  ],
-  [
-   "XO.a3",
-   "q0",
-   0.9159
-  ],
-  [
-   "XO.a3",
-   "vdd",
-   0.2759
-  ],
-  [
-   "XO.a3",
-   "vss",
-   0.2759
-  ],
-  [
-   "XO.a5",
-   "q1",
-   1.0863
-  ],
-  [
-   "XO.a5",
-   "setb3",
-   0.1335
-  ],
-  [
-   "XO.a5",
-   "vdd",
-   0.2759
-  ],
-  [
-   "XO.a5",
-   "vss",
-   0.2759
-  ],
-  [
-   "XO.a7",
-   "q1",
    1.08
   ],
   [
-   "XO.a7",
-   "setb2",
+   "XO.a11",
+   "q1b",
    0.1335
   ],
   [
-   "XO.a7",
+   "XO.a11",
+   "q2b",
+   0.1209
+  ],
+  [
+   "XO.a11",
+   "vdd",
+   0.2634
+  ],
+  [
+   "XO.a11",
+   "vss",
+   0.8902
+  ],
+  [
+   "XO.a3",
+   "q0",
+   1.0863
+  ],
+  [
+   "XO.a3",
    "vdd",
    0.2759
   ],
   [
+   "XO.a3",
+   "vss",
+   0.9907
+  ],
+  [
+   "XO.a5",
+   "q1",
+   1.4272
+  ],
+  [
+   "XO.a5",
+   "setb3",
+   0.1335
+  ],
+  [
+   "XO.a5",
+   "vdd",
+   0.2759
+  ],
+  [
+   "XO.a5",
+   "vss",
+   1.0033
+  ],
+  [
+   "XO.a7",
+   "XO.q1b",
+   0.1209
+  ],
+  [
+   "XO.a7",
+   "clk",
+   0.1335
+  ],
+  [
+   "XO.a7",
+   "q1",
+   1.4209
+  ],
+  [
+   "XO.a7",
+   "vdd",
+   0.2634
+  ],
+  [
    "XO.a7",
    "vss",
-   0.2759
+   0.9279
   ],
   [
    "XO.a9",
    "XO.q0b",
-   5.1705
+   2.8665
   ],
   [
    "XO.a9",
-   "setb1",
-   0.1335
+   "setb3",
+   0.1209
   ],
   [
    "XO.a9",
@@ -2472,1227 +2481,1222 @@
   [
    "XO.a9",
    "vss",
-   0.2759
+   0.9782
   ],
   [
    "XO.q0b",
    "XO.q1b",
-   7.2517
+   1.5185
   ],
   [
    "XO.q0b",
    "XO.q2b",
-   5.511
+   1.9745
   ],
   [
    "XO.q0b",
    "q0",
-   0.6434
-  ],
-  [
-   "XO.q0b",
-   "q2b",
-   1.2115
+   0.7853
   ],
   [
    "XO.q0b",
    "setb3",
-   1.8377
+   0.9605
   ],
   [
    "XO.q0b",
    "vdd",
-   0.2938
+   2.1438
   ],
   [
    "XO.q0b",
    "vss",
-   0.3317
+   8.8018
   ],
   [
    "XO.q1b",
    "XO.q2b",
-   7.4268
+   3.4437
   ],
   [
    "XO.q1b",
    "q0",
-   0.5163
+   0.6203
   ],
   [
    "XO.q1b",
    "q1",
-   0.779
+   1.0627
   ],
   [
    "XO.q1b",
    "q2",
-   1.9483
-  ],
-  [
-   "XO.q1b",
-   "q2b",
-   2.2851
+   2.3794
   ],
   [
    "XO.q1b",
    "setb0",
-   1.8063
+   0.8352
   ],
   [
    "XO.q1b",
    "setb1",
-   1.8063
+   0.4656
   ],
   [
    "XO.q1b",
    "vdd",
-   0.3058
+   2.5407
   ],
   [
    "XO.q1b",
    "vss",
-   0.3627
+   10.6847
   ],
   [
    "XO.q2b",
    "clk",
-   0.746
+   1.852
   ],
   [
    "XO.q2b",
    "q0",
-   0.6634
+   0.7711
   ],
   [
    "XO.q2b",
    "q1",
-   0.3529
+   0.4782
   ],
   [
    "XO.q2b",
    "q2",
-   1.0752
-  ],
-  [
-   "XO.q2b",
-   "q2b",
-   3.1342
+   1.3589
   ],
   [
    "XO.q2b",
    "setb3",
-   1.0727
+   0.4677
   ],
   [
    "XO.q2b",
    "vdd",
-   0.2885
+   0.2634
   ],
   [
    "XO.q2b",
    "vss",
-   0.2885
+   6.7328
   ],
   [
    "XPT.n",
    "clk",
-   1.0427
+   0.288
   ],
   [
    "XPT.n",
    "pht",
-   9.6579
+   1.3116
   ],
   [
    "XPT.n",
    "s0",
-   7.277
+   1.0262
   ],
   [
    "XPT.n",
    "s0n",
-   0.2583
+   0.0683
   ],
   [
    "XPT.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XPT.n",
    "vss",
-   0.2073
+   0.5874
   ],
   [
    "XR.XF0.a",
    "XR.XF0.b",
-   4.226
+   1.2031
   ],
   [
    "XR.XF0.a",
    "XR.XF0.c1",
-   2.7131
+   1.9013
   ],
   [
    "XR.XF0.a",
    "XR.XF0.clkb",
-   4.5722
+   2.7621
   ],
   [
    "XR.XF0.a",
    "clk",
-   5.0581
+   2.8131
   ],
   [
    "XR.XF0.a",
    "d0",
-   2.212
-  ],
-  [
-   "XR.XF0.a",
-   "d2",
-   0.2615
+   1.1342
   ],
   [
    "XR.XF0.a",
    "vdd",
-   0.1278
+   0.4854
   ],
   [
    "XR.XF0.a",
    "vss",
-   0.1468
+   2.0126
   ],
   [
    "XR.XF0.b",
    "XR.XF0.c",
-   2.6432
+   1.1342
   ],
   [
    "XR.XF0.b",
    "XR.XF0.c1",
-   4.1142
+   1.3025
   ],
   [
    "XR.XF0.b",
    "XR.XF0.clkb",
-   1.5546
+   0.3482
   ],
   [
    "XR.XF0.b",
    "clk",
-   4.4322
+   1.4322
   ],
   [
    "XR.XF0.b",
-   "vdd",
-   0.3184
-  ],
-  [
-   "XR.XF0.b",
-   "vss",
-   0.3373
-  ],
-  [
-   "XR.XF0.c",
-   "XR.XF0.clkb",
-   4.8
-  ],
-  [
-   "XR.XF0.c",
-   "clk",
-   4.3491
-  ],
-  [
-   "XR.XF0.c",
    "q0",
-   0.8494
+   0.4822
   ],
   [
-   "XR.XF0.c",
-   "q0b",
-   3.0979
-  ],
-  [
-   "XR.XF0.c",
-   "vdd",
-   0.1719
-  ],
-  [
-   "XR.XF0.c",
-   "vss",
-   0.1909
-  ],
-  [
-   "XR.XF0.c1",
-   "XR.XF0.clkb",
-   1.1567
-  ],
-  [
-   "XR.XF0.c1",
-   "clk",
-   3.8111
-  ],
-  [
-   "XR.XF0.c1",
-   "vdd",
-   0.2201
-  ],
-  [
-   "XR.XF0.c1",
-   "vss",
-   0.2201
-  ],
-  [
-   "XR.XF0.clkb",
-   "clk",
-   8.7087
-  ],
-  [
-   "XR.XF0.clkb",
-   "d0",
-   3.0393
-  ],
-  [
-   "XR.XF0.clkb",
-   "d2",
-   1.9616
-  ],
-  [
-   "XR.XF0.clkb",
-   "q0",
-   0.4039
-  ],
-  [
-   "XR.XF0.clkb",
-   "q0b",
-   3.905
-  ],
-  [
-   "XR.XF0.clkb",
-   "vdd",
-   0.2085
-  ],
-  [
-   "XR.XF0.clkb",
-   "vss",
-   0.2085
-  ],
-  [
-   "XR.XF1.a",
-   "XR.XF1.b",
-   4.7754
-  ],
-  [
-   "XR.XF1.a",
-   "XR.XF1.c1",
-   3.0364
-  ],
-  [
-   "XR.XF1.a",
-   "XR.XF1.clkb",
-   5.3467
-  ],
-  [
-   "XR.XF1.a",
-   "clk",
-   4.3822
-  ],
-  [
-   "XR.XF1.a",
-   "d1",
-   2.3198
-  ],
-  [
-   "XR.XF1.a",
-   "q0b",
-   0.4837
-  ],
-  [
-   "XR.XF1.a",
-   "vdd",
-   0.0838
-  ],
-  [
-   "XR.XF1.a",
-   "vss",
-   0.1027
-  ],
-  [
-   "XR.XF1.b",
-   "XR.XF1.c",
-   2.9665
-  ],
-  [
-   "XR.XF1.b",
-   "XR.XF1.c1",
-   4.6636
-  ],
-  [
-   "XR.XF1.b",
-   "XR.XF1.clkb",
-   2.499
-  ],
-  [
-   "XR.XF1.b",
-   "clk",
-   3.4127
-  ],
-  [
-   "XR.XF1.b",
-   "q0b",
-   0.2606
-  ],
-  [
-   "XR.XF1.b",
-   "vdd",
-   0.3184
-  ],
-  [
-   "XR.XF1.b",
-   "vss",
-   0.3373
-  ],
-  [
-   "XR.XF1.c",
-   "XR.XF1.clkb",
-   5.5474
-  ],
-  [
-   "XR.XF1.c",
-   "clk",
-   3.6372
-  ],
-  [
-   "XR.XF1.c",
+   "XR.XF0.b",
    "q1",
+   0.4634
+  ],
+  [
+   "XR.XF0.b",
+   "vdd",
+   0.2995
+  ],
+  [
+   "XR.XF0.b",
+   "vss",
+   2.4587
+  ],
+  [
+   "XR.XF0.c",
+   "XR.XF0.clkb",
+   3.3614
+  ],
+  [
+   "XR.XF0.c",
+   "clk",
+   2.6186
+  ],
+  [
+   "XR.XF0.c",
+   "q0",
    1.0325
   ],
   [
+   "XR.XF0.c",
+   "q0b",
+   1.1405
+  ],
+  [
+   "XR.XF0.c",
+   "vdd",
+   0.5295
+  ],
+  [
+   "XR.XF0.c",
+   "vss",
+   2.0566
+  ],
+  [
+   "XR.XF0.c1",
+   "XR.XF0.clkb",
+   0.6916
+  ],
+  [
+   "XR.XF0.c1",
+   "clk",
+   2.3093
+  ],
+  [
+   "XR.XF0.c1",
+   "vdd",
+   0.3313
+  ],
+  [
+   "XR.XF0.c1",
+   "vss",
+   0.8665
+  ],
+  [
+   "XR.XF0.clkb",
+   "clk",
+   4.8972
+  ],
+  [
+   "XR.XF0.clkb",
+   "d0",
+   1.2761
+  ],
+  [
+   "XR.XF0.clkb",
+   "d2",
+   0.5782
+  ],
+  [
+   "XR.XF0.clkb",
+   "q0",
+   0.4851
+  ],
+  [
+   "XR.XF0.clkb",
+   "q0b",
+   1.3018
+  ],
+  [
+   "XR.XF0.clkb",
+   "vdd",
+   0.1771
+  ],
+  [
+   "XR.XF0.clkb",
+   "vss",
+   5.1835
+  ],
+  [
+   "XR.XF1.a",
+   "XR.XF1.b",
+   1.5694
+  ],
+  [
+   "XR.XF1.a",
+   "XR.XF1.c1",
+   1.9013
+  ],
+  [
+   "XR.XF1.a",
+   "XR.XF1.clkb",
+   2.8505
+  ],
+  [
+   "XR.XF1.a",
+   "clk",
+   2.6428
+  ],
+  [
+   "XR.XF1.a",
+   "d1",
+   1.3498
+  ],
+  [
+   "XR.XF1.a",
+   "vdd",
+   0.5297
+  ],
+  [
+   "XR.XF1.a",
+   "vss",
+   2.3624
+  ],
+  [
+   "XR.XF1.b",
+   "XR.XF1.c",
+   1.3498
+  ],
+  [
+   "XR.XF1.b",
+   "XR.XF1.c1",
+   1.6687
+  ],
+  [
+   "XR.XF1.b",
+   "XR.XF1.clkb",
+   0.7764
+  ],
+  [
+   "XR.XF1.b",
+   "clk",
+   1.5476
+  ],
+  [
+   "XR.XF1.b",
+   "q1",
+   0.3938
+  ],
+  [
+   "XR.XF1.b",
+   "q2",
+   0.375
+  ],
+  [
+   "XR.XF1.b",
+   "vdd",
+   0.2995
+  ],
+  [
+   "XR.XF1.b",
+   "vss",
+   2.1024
+  ],
+  [
+   "XR.XF1.c",
+   "XR.XF1.clkb",
+   3.3614
+  ],
+  [
+   "XR.XF1.c",
+   "clk",
+   2.1932
+  ],
+  [
+   "XR.XF1.c",
+   "q1",
+   1.3988
+  ],
+  [
    "XR.XF1.c",
    "q1b",
-   3.4213
+   1.3561
   ],
   [
    "XR.XF1.c",
    "vdd",
-   0.1278
+   0.4854
   ],
   [
    "XR.XF1.c",
    "vss",
-   0.1468
+   2.0126
   ],
   [
    "XR.XF1.c1",
    "XR.XF1.clkb",
-   1.3252
+   0.6916
   ],
   [
    "XR.XF1.c1",
    "clk",
-   3.8111
+   2.3093
   ],
   [
    "XR.XF1.c1",
    "vdd",
-   0.2201
+   0.3313
   ],
   [
    "XR.XF1.c1",
    "vss",
-   0.2201
+   0.8665
   ],
   [
    "XR.XF1.clkb",
    "clk",
-   7.4631
+   5.5534
   ],
   [
    "XR.XF1.clkb",
    "d1",
-   3.2156
-  ],
-  [
-   "XR.XF1.clkb",
-   "q0b",
-   2.3776
+   1.6287
   ],
   [
    "XR.XF1.clkb",
    "q1",
-   0.4851
+   0.6477
   ],
   [
    "XR.XF1.clkb",
    "q1b",
-   4.5057
+   1.7023
   ],
   [
    "XR.XF1.clkb",
    "vdd",
-   0.2085
+   0.1771
   ],
   [
    "XR.XF1.clkb",
    "vss",
-   0.2085
+   5.1835
   ],
   [
    "XR.XF2.a",
    "XR.XF2.b",
-   5.3248
+   1.9356
   ],
   [
    "XR.XF2.a",
    "XR.XF2.c1",
-   3.3598
+   1.9013
   ],
   [
    "XR.XF2.a",
    "XR.XF2.clkb",
-   5.7274
+   2.7621
   ],
   [
    "XR.XF2.a",
    "clk",
-   5.4267
+   3.2627
   ],
   [
    "XR.XF2.a",
    "d2",
-   2.4276
-  ],
-  [
-   "XR.XF2.a",
-   "q1b",
-   0.3953
+   1.5654
   ],
   [
    "XR.XF2.a",
    "vdd",
-   0.1278
+   0.4854
   ],
   [
    "XR.XF2.a",
    "vss",
-   0.1468
+   2.0126
   ],
   [
    "XR.XF2.b",
    "XR.XF2.c",
-   3.2899
+   1.5654
   ],
   [
    "XR.XF2.b",
    "XR.XF2.c1",
-   5.213
+   2.035
   ],
   [
    "XR.XF2.b",
    "XR.XF2.clkb",
-   2.7851
+   0.9671
   ],
   [
    "XR.XF2.b",
    "clk",
-   4.1335
+   2.6695
   ],
   [
    "XR.XF2.b",
-   "q1b",
-   0.2606
+   "q2",
+   0.3938
   ],
   [
    "XR.XF2.b",
    "vdd",
-   0.3184
+   0.2995
   ],
   [
    "XR.XF2.b",
    "vss",
-   0.3373
+   2.1401
   ],
   [
    "XR.XF2.c",
    "XR.XF2.clkb",
-   4.8824
+   2.7733
   ],
   [
    "XR.XF2.c",
    "clk",
-   3.6372
+   2.1932
   ],
   [
    "XR.XF2.c",
    "q2",
-   1.6822
+   2.1248
   ],
   [
    "XR.XF2.c",
    "q2b",
-   3.7446
+   1.5716
   ],
   [
    "XR.XF2.c",
    "vdd",
-   0.1278
+   0.5738
   ],
   [
    "XR.XF2.c",
    "vss",
-   0.1468
+   2.4065
   ],
   [
    "XR.XF2.c1",
    "XR.XF2.clkb",
-   1.4938
+   0.6916
   ],
   [
    "XR.XF2.c1",
    "clk",
-   3.8111
+   2.3093
   ],
   [
    "XR.XF2.c1",
    "vdd",
-   0.2201
+   0.3313
   ],
   [
    "XR.XF2.c1",
    "vss",
-   0.2201
+   0.8665
   ],
   [
    "XR.XF2.clkb",
    "clk",
-   7.4506
+   5.5409
   ],
   [
    "XR.XF2.clkb",
    "d2",
-   3.3919
-  ],
-  [
-   "XR.XF2.clkb",
-   "q1b",
-   2.3776
+   1.9813
   ],
   [
    "XR.XF2.clkb",
    "q2",
-   0.3705
+   0.4558
   ],
   [
    "XR.XF2.clkb",
    "q2b",
-   5.1065
+   2.1028
   ],
   [
    "XR.XF2.clkb",
    "vdd",
-   0.2085
+   0.1771
   ],
   [
    "XR.XF2.clkb",
    "vss",
-   0.2085
+   5.1835
   ],
   [
    "XRF0.a",
    "XRF0.b",
-   9.8116
+   1.02
   ],
   [
    "XRF0.a",
    "XRF0.c1",
-   6.0004
+   1.5779
   ],
   [
    "XRF0.a",
    "XRF0.clkb",
-   10.4446
+   2.1845
   ],
   [
    "XRF0.a",
    "clk",
-   5.4267
+   3.3444
   ],
   [
    "XRF0.a",
    "dr0",
-   5.7689
+   1.0264
   ],
   [
    "XRF0.a",
    "vdd",
-   0.1278
+   0.109
   ],
   [
    "XRF0.a",
    "vss",
-   0.1468
+   1.9561
   ],
   [
    "XRF0.b",
    "XRF0.c",
-   5.9305
+   1.0264
   ],
   [
    "XRF0.b",
    "XRF0.c1",
-   9.6997
+   1.1193
   ],
   [
    "XRF0.b",
    "XRF0.clkb",
-   5.1216
+   0.4903
   ],
   [
    "XRF0.b",
    "clk",
-   4.1335
+   1.2166
+  ],
+  [
+   "XRF0.b",
+   "comp",
+   0.375
   ],
   [
    "XRF0.b",
    "vdd",
-   0.3184
+   0.2995
   ],
   [
    "XRF0.b",
    "vss",
-   0.3373
+   2.0459
   ],
   [
    "XRF0.c",
    "XRF0.clkb",
-   9.5996
+   2.1957
   ],
   [
    "XRF0.c",
    "clk",
-   3.6372
+   2.4466
   ],
   [
    "XRF0.c",
    "r0",
-   8.541
+   1.5819
   ],
   [
    "XRF0.c",
    "r0b",
-   6.2987
+   1.0264
   ],
   [
    "XRF0.c",
    "setb0",
-   1.4392
+   0.3892
   ],
   [
    "XRF0.c",
    "vdd",
-   0.1278
+   0.109
   ],
   [
    "XRF0.c",
    "vss",
-   0.1468
+   2.35
   ],
   [
    "XRF0.c1",
    "XRF0.clkb",
-   2.8705
+   0.523
   ],
   [
    "XRF0.c1",
    "clk",
-   3.8111
+   2.4205
   ],
   [
    "XRF0.c1",
    "vdd",
-   0.2201
+   0.2075
   ],
   [
    "XRF0.c1",
    "vss",
-   0.2201
+   0.8288
   ],
   [
    "XRF0.clkb",
    "clk",
-   7.4506
+   3.6853
   ],
   [
    "XRF0.clkb",
    "dr0",
-   11.263
+   1.4401
   ],
   [
    "XRF0.clkb",
    "r0",
-   2.0349
+   1.4661
   ],
   [
    "XRF0.clkb",
    "r0b",
-   10.0125
+   1.1015
   ],
   [
    "XRF0.clkb",
    "vdd",
-   0.2085
+   0.1771
   ],
   [
    "XRF0.clkb",
    "vss",
-   0.2085
+   5.0893
   ],
   [
    "XRF1.a",
    "XRF1.b",
-   11.6429
+   1.02
   ],
   [
    "XRF1.a",
    "XRF1.c1",
-   7.0783
+   1.5779
   ],
   [
    "XRF1.a",
    "XRF1.clkb",
-   12.3699
+   2.1845
   ],
   [
    "XRF1.a",
    "clk",
-   4.6817
+   2.9341
   ],
   [
    "XRF1.a",
    "dr1",
-   6.8467
+   1.0264
   ],
   [
    "XRF1.a",
    "vdd",
-   0.1278
+   0.109
   ],
   [
    "XRF1.a",
    "vss",
-   0.1468
+   1.9561
   ],
   [
    "XRF1.b",
    "XRF1.c",
-   7.0084
+   1.0264
   ],
   [
    "XRF1.b",
    "XRF1.c1",
-   11.531
+   1.1193
   ],
   [
    "XRF1.b",
    "XRF1.clkb",
-   3.8304
+   0.292
   ],
   [
    "XRF1.b",
    "clk",
-   4.1335
+   1.2166
+  ],
+  [
+   "XRF1.b",
+   "comp",
+   0.4634
   ],
   [
    "XRF1.b",
    "vdd",
-   0.3184
+   0.2995
   ],
   [
    "XRF1.b",
    "vss",
-   0.3373
+   2.4398
   ],
   [
    "XRF1.c",
    "XRF1.clkb",
-   14.8904
+   2.614
   ],
   [
    "XRF1.c",
    "clk",
-   3.6372
+   2.3582
   ],
   [
    "XRF1.c",
    "r1",
-   10.3723
+   1.5819
   ],
   [
    "XRF1.c",
    "r1b",
-   7.3765
+   1.0264
   ],
   [
    "XRF1.c",
    "setb1",
-   1.3628
+   0.2934
   ],
   [
    "XRF1.c",
    "vdd",
-   0.1719
+   0.1531
   ],
   [
    "XRF1.c",
    "vss",
-   0.1909
+   2.0001
   ],
   [
    "XRF1.c1",
    "XRF1.clkb",
-   3.4325
+   0.523
   ],
   [
    "XRF1.c1",
    "clk",
-   3.8111
+   2.4205
   ],
   [
    "XRF1.c1",
    "vdd",
-   0.2201
+   0.2075
   ],
   [
    "XRF1.c1",
    "vss",
-   0.2201
+   0.8288
   ],
   [
    "XRF1.clkb",
    "clk",
-   6.3625
+   3.1601
   ],
   [
    "XRF1.clkb",
    "dr1",
-   13.4392
+   1.4401
   ],
   [
    "XRF1.clkb",
    "r1",
-   4.6293
+   1.7819
   ],
   [
    "XRF1.clkb",
    "r1b",
-   12.0149
+   1.1015
   ],
   [
    "XRF1.clkb",
    "vdd",
-   0.2085
+   0.1771
   ],
   [
    "XRF1.clkb",
    "vss",
-   0.2085
+   5.0893
   ],
   [
    "XRF2.a",
    "XRF2.b",
-   10.7399
+   0.7727
   ],
   [
    "XRF2.a",
    "XRF2.c1",
-   8.1561
+   1.5814
   ],
   [
    "XRF2.a",
    "XRF2.clkb",
-   14.4923
+   2.0804
   ],
   [
    "XRF2.a",
    "clk",
-   5.4267
+   2.6794
   ],
   [
    "XRF2.a",
    "dr2",
-   7.9245
+   1.0264
   ],
   [
    "XRF2.a",
    "vdd",
-   0.1278
+   0.109
   ],
   [
    "XRF2.a",
    "vss",
-   0.1468
+   2.3311
   ],
   [
    "XRF2.b",
    "XRF2.c",
-   8.0862
+   1.0264
   ],
   [
    "XRF2.b",
    "XRF2.c1",
-   10.3173
+   0.779
   ],
   [
    "XRF2.b",
    "XRF2.clkb",
-   7.1173
+   0.4903
   ],
   [
    "XRF2.b",
    "clk",
-   4.1335
+   1.2166
+  ],
+  [
+   "XRF2.b",
+   "comp",
+   0.4634
   ],
   [
    "XRF2.b",
    "vdd",
-   0.2321
+   0.2133
   ],
   [
    "XRF2.b",
    "vss",
-   0.2511
+   2.3536
   ],
   [
    "XRF2.c",
    "XRF2.clkb",
-   17.3819
+   2.3648
   ],
   [
    "XRF2.c",
    "clk",
-   3.6372
+   1.7893
   ],
   [
    "XRF2.c",
    "r2",
-   12.2037
+   1.3988
   ],
   [
    "XRF2.c",
    "r2b",
-   8.4543
+   1.0264
   ],
   [
    "XRF2.c",
    "vdd",
-   0.1278
+   0.109
   ],
   [
    "XRF2.c",
    "vss",
-   0.1468
+   1.9372
   ],
   [
    "XRF2.c1",
    "XRF2.clkb",
-   3.9944
+   0.4668
   ],
   [
    "XRF2.c1",
    "clk",
-   3.8111
+   2.214
   ],
   [
    "XRF2.c1",
    "vdd",
-   0.2201
+   0.2075
   ],
   [
    "XRF2.c1",
    "vss",
-   0.2201
+   0.8036
   ],
   [
    "XRF2.clkb",
    "clk",
-   7.4506
+   3.2903
   ],
   [
    "XRF2.clkb",
    "dr2",
-   15.6153
+   1.4401
   ],
   [
    "XRF2.clkb",
    "r2",
-   5.4419
+   1.7007
   ],
   [
    "XRF2.clkb",
    "r2b",
-   14.0174
+   1.1015
   ],
   [
    "XRF2.clkb",
    "vdd",
-   0.2085
+   0.1771
   ],
   [
    "XRF2.clkb",
    "vss",
-   0.2085
+   5.0579
   ],
   [
    "XRF3.a",
    "XRF3.b",
-   15.3056
+   1.02
   ],
   [
    "XRF3.a",
    "XRF3.c1",
-   9.2339
+   1.5814
   ],
   [
    "XRF3.a",
    "XRF3.clkb",
-   16.2207
+   1.992
   ],
   [
    "XRF3.a",
    "clk",
-   5.4267
+   2.6794
   ],
   [
    "XRF3.a",
    "dr3",
-   9.0023
+   1.0264
   ],
   [
    "XRF3.a",
    "vdd",
-   0.1278
+   0.109
   ],
   [
    "XRF3.a",
    "vss",
-   0.1468
+   1.9372
   ],
   [
    "XRF3.b",
    "XRF3.c",
-   9.164
+   1.0264
   ],
   [
    "XRF3.b",
    "XRF3.c1",
-   15.1937
+   1.1193
   ],
   [
    "XRF3.b",
    "XRF3.clkb",
-   7.9826
+   0.4903
   ],
   [
    "XRF3.b",
    "clk",
-   4.1335
+   1.2166
+  ],
+  [
+   "XRF3.b",
+   "comp",
+   0.375
   ],
   [
    "XRF3.b",
    "vdd",
-   0.3184
+   0.2995
   ],
   [
    "XRF3.b",
    "vss",
-   0.3373
+   2.0459
   ],
   [
    "XRF3.c",
    "XRF3.clkb",
-   19.8734
+   2.4532
   ],
   [
    "XRF3.c",
    "clk",
-   3.6372
+   1.7893
   ],
   [
    "XRF3.c",
    "r3",
-   10.8559
+   1.0689
   ],
   [
    "XRF3.c",
    "r3b",
-   9.5322
+   1.0264
   ],
   [
    "XRF3.c",
    "setb3",
-   1.21
+   0.351
   ],
   [
    "XRF3.c",
    "vdd",
-   0.1719
+   0.1531
   ],
   [
    "XRF3.c",
    "vss",
-   0.1909
+   2.3752
   ],
   [
    "XRF3.c1",
    "XRF3.clkb",
-   4.5563
+   0.4668
   ],
   [
    "XRF3.c1",
    "clk",
-   3.8111
+   2.214
   ],
   [
    "XRF3.c1",
    "vdd",
-   0.2201
+   0.2075
   ],
   [
    "XRF3.c1",
    "vss",
-   0.2201
+   0.8036
   ],
   [
    "XRF3.clkb",
    "clk",
-   6.6207
+   2.9085
   ],
   [
    "XRF3.clkb",
    "dr3",
-   14.5454
+   1.1032
   ],
   [
    "XRF3.clkb",
    "r3",
-   6.2545
+   1.7891
   ],
   [
    "XRF3.clkb",
    "r3b",
-   16.0199
+   1.1015
   ],
   [
    "XRF3.clkb",
    "vdd",
-   0.2085
+   0.1771
   ],
   [
    "XRF3.clkb",
    "vss",
-   0.2085
+   5.4518
   ],
   [
    "XS0a.n",
@@ -3701,63 +3705,68 @@
   ],
   [
    "XS0a.n",
+   "q0b",
+   0.0797
+  ],
+  [
+   "XS0a.n",
    "q1b",
-   1.36
+   0.288
   ],
   [
    "XS0a.n",
    "q2b",
-   4.8753
+   1.0262
   ],
   [
    "XS0a.n",
    "s0a",
-   7.4221
+   1.0644
   ],
   [
    "XS0a.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XS0a.n",
    "vss",
-   0.2073
+   0.5874
   ],
   [
    "XS0b.n",
    "q0b",
-   1.1951
+   0.288
   ],
   [
    "XS0b.n",
    "s0",
-   9.3195
+   1.3116
   ],
   [
    "XS0b.n",
    "s0a",
-   7.0137
+   1.0262
   ],
   [
    "XS0b.n",
    "vdd",
-   0.381
+   0.3685
   ],
   [
    "XS0b.n",
    "vss",
-   0.2073
+   0.5874
   ],
   [
    "b0",
    "b1",
-   1.727
+   0.4441
   ],
   [
    "b0",
    "b2",
-   0.1506
+   0.2709
   ],
   [
    "b0",
@@ -3767,17 +3776,17 @@
   [
    "b0",
    "dn0",
-   11.669
+   5.6777
   ],
   [
    "b0",
    "s0",
-   5.238
+   2.6163
   ],
   [
    "b0",
    "s0n",
-   4.9236
+   2.3581
   ],
   [
    "b0",
@@ -3787,52 +3796,52 @@
   [
    "b0",
    "upb0",
-   11.5078
+   5.7311
   ],
   [
    "b0",
    "upb2",
-   0.2511
+   0.4769
   ],
   [
    "b0",
    "vdd",
-   7.2796
+   2.3617
   ],
   [
    "b0",
    "vin",
-   11.4909
+   6.4957
   ],
   [
    "b0",
    "vref",
-   13.2172
+   6.5374
   ],
   [
    "b0",
    "vss",
-   14.2978
+   18.336
   ],
   [
    "b1",
    "b2",
-   1.9759
+   0.4441
   ],
   [
    "b1",
    "dn1",
-   11.8576
+   6.0485
   ],
   [
    "b1",
    "s0",
-   5.328
+   2.7899
   ],
   [
    "b1",
    "s0n",
-   5.0117
+   2.5281
   ],
   [
    "b1",
@@ -3842,52 +3851,52 @@
   [
    "b1",
    "upb1",
-   11.7871
+   6.252
   ],
   [
    "b1",
    "vdd",
-   4.84
+   2.3617
   ],
   [
    "b1",
    "vin",
-   11.6566
+   6.8208
   ],
   [
    "b1",
    "vref",
-   10.2574
+   5.2091
   ],
   [
    "b1",
    "vss",
-   14.2978
+   18.0902
   ],
   [
    "b2",
    "b3",
-   2.793
+   0.4441
   ],
   [
    "b2",
    "dn1",
-   2.588
+   1.1616
   ],
   [
    "b2",
    "dn2",
-   13.3709
+   6.4131
   ],
   [
    "b2",
    "s0",
-   5.4179
+   2.9635
   ],
   [
    "b2",
    "s0n",
-   5.0999
+   2.6982
   ],
   [
    "b2",
@@ -3896,188 +3905,163 @@
   ],
   [
    "b2",
-   "upb1",
-   0.9347
-  ],
-  [
-   "b2",
    "upb2",
-   14.8444
+   7.7976
   ],
   [
    "b2",
    "vdd",
-   4.84
+   2.3617
   ],
   [
    "b2",
    "vin",
-   11.8223
+   7.1459
   ],
   [
    "b2",
    "vref",
-   10.2574
+   5.2091
   ],
   [
    "b2",
    "vss",
-   14.2978
-  ],
-  [
-   "b3",
-   "bt",
-   1.5301
+   23.7757
   ],
   [
    "b3",
    "dn2",
-   7.8322
+   3.5153
   ],
   [
    "b3",
    "dn3",
-   15.9069
+   6.7776
   ],
   [
    "b3",
    "s0",
-   5.5079
+   3.1371
   ],
   [
    "b3",
    "s0n",
-   5.1881
+   2.8682
   ],
   [
    "b3",
    "top",
-   0.9425
-  ],
-  [
-   "b3",
-   "upb2",
-   3.2884
+   0.9362
   ],
   [
    "b3",
    "upb3",
-   20.2708
+   10.5158
   ],
   [
    "b3",
    "vdd",
-   4.84
+   2.3617
   ],
   [
    "b3",
    "vin",
-   11.988
+   7.471
   ],
   [
    "b3",
    "vref",
-   10.2448
+   5.1965
   ],
   [
    "b3",
    "vss",
-   14.2978
+   34.0183
   ],
   [
    "bt",
    "dn3",
-   0.8803
-  ],
-  [
-   "bt",
-   "pht",
-   0.7608
-  ],
-  [
-   "bt",
-   "phtb",
-   0.5873
+   0.3951
   ],
   [
    "bt",
    "s0",
-   5.5978
+   3.3108
   ],
   [
    "bt",
    "s0n",
-   23.5145
+   12.9176
   ],
   [
    "bt",
    "top",
-   0.0523
-  ],
-  [
-   "bt",
-   "upb3",
-   0.1683
+   0.0586
   ],
   [
    "bt",
    "vin",
-   12.1537
+   7.7961
   ],
   [
    "bt",
    "vss",
-   14.2915
+   19.7054
   ],
   [
    "clk",
    "clkc",
-   2.6875
+   1.6237
+  ],
+  [
+   "clk",
+   "comp",
+   0.1256
   ],
   [
    "clk",
    "d0",
-   0.9101
+   0.3482
   ],
   [
    "clk",
    "d1",
-   1.8869
+   0.492
   ],
   [
    "clk",
    "d2",
-   8.2552
+   3.9821
   ],
   [
    "clk",
    "dr0",
-   2.2304
+   0.6197
   ],
   [
    "clk",
    "dr1",
-   2.2304
+   0.6197
   ],
   [
    "clk",
    "dr2",
-   2.2304
+   0.6197
   ],
   [
    "clk",
    "dr3",
-   2.2304
+   0.6197
   ],
   [
    "clk",
    "pht",
-   0.8374
+   0.5277
   ],
   [
    "clk",
    "phtb",
-   1.1798
+   0.7099
   ],
   [
    "clk",
@@ -4087,7 +4071,7 @@
   [
    "clk",
    "q0b",
-   1.0631
+   0.411
   ],
   [
    "clk",
@@ -4097,467 +4081,557 @@
   [
    "clk",
    "q1b",
-   1.0631
+   0.492
   ],
   [
    "clk",
    "q2",
-   0.4877
+   0.6009
   ],
   [
    "clk",
    "q2b",
-   1.0631
+   3.6843
   ],
   [
    "clk",
    "r0",
-   0.6903
+   0.3236
   ],
   [
    "clk",
    "r0b",
-   1.0569
+   0.2857
   ],
   [
    "clk",
    "r1",
-   0.6903
+   0.3236
   ],
   [
    "clk",
    "r1b",
-   1.0569
+   0.2857
   ],
   [
    "clk",
    "r2b",
-   1.0569
+   0.2857
   ],
   [
    "clk",
    "r3",
-   0.6841
+   0.2881
   ],
   [
    "clk",
    "r3b",
-   1.0569
+   0.2857
   ],
   [
    "clk",
    "s0",
-   3.0636
+   1.9456
   ],
   [
    "clk",
    "s0n",
-   1.2238
+   0.7539
   ],
   [
    "clk",
    "setb0",
-   1.9128
+   1.1786
   ],
   [
    "clk",
    "setb1",
-   1.088
+   0.4872
   ],
   [
    "clk",
    "setb3",
-   1.0817
+   0.6571
   ],
   [
    "clk",
    "vdd",
-   0.2843
+   0.052
   ],
   [
    "clk",
    "vss",
-   0.4551
-  ],
-  [
-   "clkc",
-   "comp",
-   12.0889
+   86.3731
   ],
   [
    "clkc",
    "dn0",
-   3.8942
+   1.2535
   ],
   [
    "clkc",
    "dn1",
-   1.3311
+   0.4962
   ],
   [
    "clkc",
    "outn",
-   11.0595
+   4.5586
   ],
   [
    "clkc",
    "outp",
-   11.0595
+   4.5586
   ],
   [
    "clkc",
    "p",
-   15.1058
-  ],
-  [
-   "clkc",
-   "pht",
-   12.5694
+   6.3573
   ],
   [
    "clkc",
    "phtb",
-   29.8995
+   13.6117
   ],
   [
    "clkc",
    "q",
-   12.2268
+   4.5272
   ],
   [
    "clkc",
    "setb0",
-   2.3389
+   0.9605
   ],
   [
    "clkc",
    "setn0",
-   2.9156
+   0.3404
   ],
   [
    "clkc",
    "tail",
-   11.3247
+   4.2721
   ],
   [
    "clkc",
-   "vcm",
-   2.0759
+   "upb0",
+   9.795
   ],
   [
    "clkc",
    "vdd",
-   55.9061
+   23.0059
   ],
   [
    "clkc",
    "vss",
-   15.9583
+   71.4052
   ],
   [
    "comp",
    "compb",
-   4.9477
+   0.7144
   ],
   [
    "comp",
-   "ma0",
-   0.3608
+   "dac1",
+   0.3224
+  ],
+  [
+   "comp",
+   "dac2",
+   0.234
+  ],
+  [
+   "comp",
+   "dac3",
+   0.234
+  ],
+  [
+   "comp",
+   "dr0",
+   0.2055
+  ],
+  [
+   "comp",
+   "dr1",
+   0.2055
+  ],
+  [
+   "comp",
+   "dr2",
+   0.2055
+  ],
+  [
+   "comp",
+   "dr3",
+   0.2938
+  ],
+  [
+   "comp",
+   "mb0",
+   0.0821
+  ],
+  [
+   "comp",
+   "mb1",
+   0.0821
+  ],
+  [
+   "comp",
+   "mb2",
+   0.1705
+  ],
+  [
+   "comp",
+   "mb3",
+   0.0821
+  ],
+  [
+   "comp",
+   "mo0",
+   0.1209
+  ],
+  [
+   "comp",
+   "mo1",
+   0.2093
+  ],
+  [
+   "comp",
+   "mo2",
+   0.1209
+  ],
+  [
+   "comp",
+   "mo3",
+   0.1209
   ],
   [
    "comp",
    "outnb",
-   4.9467
+   0.8982
   ],
   [
    "comp",
    "outp",
-   1.8589
+   0.2691
   ],
   [
    "comp",
    "outpb",
-   8.7024
+   1.5479
   ],
   [
    "comp",
-   "phtb",
-   7.8067
+   "r0b",
+   0.1112
   ],
   [
    "comp",
-   "r0",
-   1.3565
+   "r1b",
+   0.1112
+  ],
+  [
+   "comp",
+   "r2",
+   2.1787
+  ],
+  [
+   "comp",
+   "r2b",
+   0.1112
+  ],
+  [
+   "comp",
+   "r3",
+   2.0903
+  ],
+  [
+   "comp",
+   "r3b",
+   0.1112
+  ],
+  [
+   "comp",
+   "s0n",
+   0.0502
   ],
   [
    "comp",
    "setb0",
-   4.2013
+   0.8664
   ],
   [
    "comp",
    "setb1",
-   5.4983
+   6.3463
   ],
   [
    "comp",
    "setb2",
-   5.2064
+   1.1814
   ],
   [
    "comp",
    "setb3",
-   4.9145
+   1.1814
   ],
   [
    "comp",
    "setn0",
-   0.6404
+   0.2909
   ],
   [
    "comp",
    "setn1",
-   2.815
+   0.6823
   ],
   [
    "comp",
    "setn2",
-   2.815
+   0.6823
   ],
   [
    "comp",
    "setn3",
-   2.815
+   0.7707
   ],
   [
    "comp",
    "vdd",
-   0.1693
+   0.1316
   ],
   [
    "comp",
    "vss",
-   0.5051
+   54.32
   ],
   [
    "compb",
    "outnb",
-   14.6745
-  ],
-  [
-   "compb",
-   "outp",
-   0.0922
+   0.9887
   ],
   [
    "compb",
    "outpb",
-   12.9957
+   1.3198
   ],
   [
    "compb",
    "vdd",
-   0.2073
+   0.1947
   ],
   [
    "compb",
    "vss",
-   0.381
+   0.7988
   ],
   [
    "d0",
-   "d1",
-   0.5274
+   "q0",
+   0.761
+  ],
+  [
+   "d0",
+   "q1",
+   0.7485
   ],
   [
    "d0",
    "vdd",
-   0.3063
+   0.2938
   ],
   [
    "d0",
    "vss",
-   0.3063
+   3.6793
   ],
   [
    "d1",
-   "d2",
-   1.4493
+   "q1",
+   1.7713
+  ],
+  [
+   "d1",
+   "q2",
+   1.7587
   ],
   [
    "d1",
    "vdd",
-   0.2201
+   0.2075
   ],
   [
    "d1",
    "vss",
-   0.2201
+   8.12
+  ],
+  [
+   "d2",
+   "q2",
+   2.7815
   ],
   [
    "d2",
    "vdd",
-   0.3063
+   0.2938
   ],
   [
    "d2",
    "vss",
-   0.3063
+   12.7332
   ],
   [
    "dac0",
    "dn0",
-   2.925
+   0.4509
   ],
   [
    "dac0",
    "s0",
-   4.5757
+   1.0001
   ],
   [
    "dac0",
    "s0n",
-   8.0046
+   1.7312
+  ],
+  [
+   "dac0",
+   "setb1",
+   0.234
   ],
   [
    "dac0",
    "upb0",
-   6.6772
+   1.0857
   ],
   [
    "dac0",
    "vdd",
-   0.3127
+   0.2939
   ],
   [
    "dac0",
    "vss",
-   0.3127
+   1.3657
   ],
   [
    "dac1",
    "dn1",
-   3.4747
+   0.396
   ],
   [
    "dac1",
    "s0",
-   4.5757
+   0.8923
   ],
   [
    "dac1",
    "s0n",
-   6.4277
+   1.272
   ],
   [
    "dac1",
    "upb1",
-   7.8121
+   0.8971
   ],
   [
    "dac1",
    "vdd",
-   0.2265
+   0.2077
   ],
   [
    "dac1",
    "vss",
-   0.2265
+   1.6546
   ],
   [
    "dac2",
    "dn2",
-   4.0245
+   0.396
   ],
   [
    "dac2",
    "s0",
-   4.5757
+   0.8923
   ],
   [
    "dac2",
    "s0n",
-   8.0046
+   1.5443
   ],
   [
    "dac2",
    "upb2",
-   9.0835
+   0.9654
   ],
   [
    "dac2",
    "vdd",
-   0.3127
+   0.2939
   ],
   [
    "dac2",
    "vss",
-   0.3127
+   1.3469
   ],
   [
    "dac3",
    "dn3",
-   4.5743
+   0.396
   ],
   [
    "dac3",
    "s0",
-   4.5757
+   0.8923
   ],
   [
    "dac3",
    "s0n",
-   8.0046
+   1.5443
   ],
   [
    "dac3",
    "upb3",
-   10.2866
+   0.9654
   ],
   [
    "dac3",
    "vdd",
-   0.3127
+   0.2939
   ],
   [
    "dac3",
    "vss",
-   0.3127
+   1.3469
   ],
   [
    "dn0",
    "dn1",
-   5.7234
+   2.4391
   ],
   [
    "dn0",
    "dn2",
-   1.1034
-  ],
-  [
-   "dn0",
-   "ma1",
-   0.2371
+   1.0528
   ],
   [
    "dn0",
    "s0",
-   5.4324
-  ],
-  [
-   "dn0",
-   "setn1",
-   0.7885
+   2.5773
   ],
   [
    "dn0",
    "upb0",
-   28.3498
+   12.7592
   ],
   [
    "dn0",
    "upb1",
-   3.2201
+   6.8342
   ],
   [
    "dn0",
@@ -4566,53 +4640,43 @@
   ],
   [
    "dn0",
-   "vref",
-   0.2123
-  ],
-  [
-   "dn0",
    "vss",
-   13.8921
+   62.1253
   ],
   [
    "dn1",
    "dn2",
-   5.0722
+   2.5469
   ],
   [
    "dn1",
    "dn3",
-   0.6733
-  ],
-  [
-   "dn1",
-   "ma2",
-   0.2941
+   1.1034
   ],
   [
    "dn1",
    "s0",
-   5.4324
+   2.5773
   ],
   [
    "dn1",
    "setb2",
-   2.2376
+   1.2576
   ],
   [
    "dn1",
    "setn2",
-   3.579
+   0.2865
   ],
   [
    "dn1",
    "upb1",
-   22.6684
+   10.2092
   ],
   [
    "dn1",
    "upb2",
-   3.631
+   3.9618
   ],
   [
    "dn1",
@@ -4622,47 +4686,42 @@
   [
    "dn1",
    "vss",
-   13.8921
+   50.7939
   ],
   [
    "dn2",
    "dn3",
-   4.4209
-  ],
-  [
-   "dn2",
-   "ma3",
-   0.2941
+   2.6547
   ],
   [
    "dn2",
    "outn",
-   0.414
+   0.3887
   ],
   [
    "dn2",
    "s0",
-   5.4324
+   2.5773
   ],
   [
    "dn2",
    "setb3",
-   2.1069
+   1.1922
   ],
   [
    "dn2",
    "setn3",
-   4.2004
+   0.2865
   ],
   [
    "dn2",
    "upb2",
-   17.1839
+   7.7477
   ],
   [
    "dn2",
    "upb3",
-   4.0419
+   1.0893
   ],
   [
    "dn2",
@@ -4672,42 +4731,27 @@
   [
    "dn2",
    "vss",
-   13.8921
+   39.8564
   ],
   [
    "dn3",
    "outn",
-   2.7119
-  ],
-  [
-   "dn3",
-   "outnb",
-   0.2277
+   1.6428
   ],
   [
    "dn3",
    "outp",
-   0.8609
-  ],
-  [
-   "dn3",
-   "pht",
-   3.0714
+   0.3887
   ],
   [
    "dn3",
    "s0",
-   5.4324
-  ],
-  [
-   "dn3",
-   "s0n",
-   4.6408
+   2.5773
   ],
   [
    "dn3",
    "upb3",
-   11.6995
+   5.2862
   ],
   [
    "dn3",
@@ -4717,382 +4761,332 @@
   [
    "dn3",
    "vss",
-   13.8921
+   28.9188
   ],
   [
    "dr0",
    "vdd",
-   0.3063
+   0.2938
   ],
   [
    "dr0",
    "vss",
-   0.3063
+   1.247
   ],
   [
    "dr1",
    "vdd",
-   0.3063
+   0.2938
   ],
   [
    "dr1",
    "vss",
-   0.3063
+   1.247
   ],
   [
    "dr2",
    "vdd",
-   0.3063
+   0.2938
   ],
   [
    "dr2",
    "vss",
-   0.3063
+   1.247
   ],
   [
    "dr3",
    "vdd",
-   0.3063
+   0.2938
   ],
   [
    "dr3",
    "vss",
-   0.3063
+   1.6409
   ],
   [
    "eoc",
    "q1b",
-   1.5557
+   0.3277
   ],
   [
    "eoc",
    "q2b",
-   1.0538
+   0.1967
   ],
   [
    "eoc",
    "vdd",
-   0.2697
+   0.2634
   ],
   [
    "eoc",
    "vss",
-   0.2697
+   0.3645
   ],
   [
    "ma0",
    "mb0",
-   5.1074
+   0.6767
   ],
   [
    "ma0",
    "r0",
-   3.5056
+   0.8066
   ],
   [
    "ma0",
    "setn0",
-   1.7557
+   0.203
   ],
   [
    "ma0",
    "vdd",
-   0.2759
+   0.2634
   ],
   [
    "ma0",
    "vss",
-   0.2759
+   1.9031
   ],
   [
    "ma1",
    "mb1",
-   6.1852
+   0.6767
   ],
   [
    "ma1",
    "r1",
-   4.1321
+   0.8066
   ],
   [
    "ma1",
    "setn1",
-   2.1957
+   0.203
   ],
   [
    "ma1",
    "vdd",
-   0.2759
+   0.2634
   ],
   [
    "ma1",
    "vss",
-   0.2759
+   1.9031
   ],
   [
    "ma2",
    "mb2",
-   7.32
+   0.6767
   ],
   [
    "ma2",
    "r2",
-   4.9556
+   0.8323
   ],
   [
    "ma2",
    "setn2",
-   2.5739
+   0.203
   ],
   [
    "ma2",
    "vdd",
-   0.2759
+   0.2634
   ],
   [
    "ma2",
    "vss",
-   0.2759
+   2.2845
   ],
   [
    "ma3",
    "mb3",
-   8.3409
+   0.6767
   ],
   [
    "ma3",
    "r3",
-   0.6404
-  ],
-  [
-   "ma3",
-   "setn3",
-   0.2156
+   0.2909
   ],
   [
    "ma3",
    "vdd",
-   0.1897
+   0.1771
   ],
   [
    "ma3",
    "vss",
-   0.1897
-  ],
-  [
-   "mb0",
-   "r0",
-   0.0946
+   2.1983
   ],
   [
    "mb0",
    "vdd",
-   0.3007
+   0.2881
   ],
   [
    "mb0",
    "vss",
-   0.2817
-  ],
-  [
-   "mb1",
-   "r1",
-   0.0946
+   0.6726
   ],
   [
    "mb1",
    "vdd",
-   0.3007
+   0.2881
   ],
   [
    "mb1",
    "vss",
-   0.2817
-  ],
-  [
-   "mb2",
-   "r2",
-   0.183
+   0.6726
   ],
   [
    "mb2",
    "vdd",
-   0.2144
+   0.2019
   ],
   [
    "mb2",
    "vss",
-   0.1955
-  ],
-  [
-   "mb3",
-   "r3",
-   0.0946
+   0.9803
   ],
   [
    "mb3",
    "vdd",
-   0.3007
+   0.2881
   ],
   [
    "mb3",
    "vss",
-   0.2817
+   0.6726
   ],
   [
    "mo0",
    "s0n",
-   7.3072
+   1.08
   ],
   [
    "mo0",
    "vdd",
-   0.2759
+   0.2634
   ],
   [
    "mo0",
    "vss",
-   0.2759
+   0.84
   ],
   [
    "mo1",
    "s0n",
-   4.6926
+   0.7523
   ],
   [
    "mo1",
    "vdd",
-   0.1897
+   0.1771
   ],
   [
    "mo1",
    "vss",
-   0.1897
+   1.1477
   ],
   [
    "mo2",
    "s0n",
-   7.3072
+   1.08
   ],
   [
    "mo2",
    "vdd",
-   0.2759
+   0.2634
   ],
   [
    "mo2",
    "vss",
-   0.2759
+   0.84
   ],
   [
    "mo3",
    "s0n",
-   7.3072
+   1.08
   ],
   [
    "mo3",
    "vdd",
-   0.2759
+   0.2634
   ],
   [
    "mo3",
    "vss",
-   0.2759
+   0.84
   ],
   [
    "outn",
    "outnb",
-   12.5346
+   0.7664
   ],
   [
    "outn",
    "outp",
-   54.6078
-  ],
-  [
-   "outn",
-   "outpb",
-   0.1763
+   23.9055
   ],
   [
    "outn",
    "p",
-   9.9043
+   4.2714
   ],
   [
    "outn",
    "pht",
-   0.414
+   0.3887
   ],
   [
    "outn",
    "q",
-   5.9782
-  ],
-  [
-   "outn",
-   "top",
-   2.8833
-  ],
-  [
-   "outn",
-   "upb3",
-   0.8781
-  ],
-  [
-   "outn",
-   "vcm",
-   0.8799
+   3.1657
   ],
   [
    "outn",
    "vdd",
-   45.6944
+   18.9425
   ],
   [
    "outn",
    "vss",
-   13.4625
+   15.8503
   ],
   [
    "outnb",
    "outp",
-   5.6838
+   0.334
   ],
   [
    "outnb",
    "outpb",
-   7.0001
-  ],
-  [
-   "outnb",
-   "upb3",
-   0.1513
+   0.5505
   ],
   [
    "outnb",
    "vdd",
-   0.2759
+   0.2634
   ],
   [
    "outnb",
    "vss",
-   0.2759
+   1.2599
   ],
   [
    "outp",
    "outpb",
-   12.7631
+   1.0501
   ],
   [
    "outp",
    "p",
-   4.7843
+   1.9717
   ],
   [
    "outp",
    "pht",
-   0.8161
+   3.2315
   ],
   [
    "outp",
@@ -5102,32 +5096,27 @@
   [
    "outp",
    "q",
-   10.9004
-  ],
-  [
-   "outp",
-   "top",
-   1.5543
+   4.3776
   ],
   [
    "outp",
    "vdd",
-   48.7657
+   19.4247
   ],
   [
    "outp",
    "vss",
-   13.4625
+   16.6874
   ],
   [
    "outpb",
    "vdd",
-   0.2759
+   0.2634
   ],
   [
    "outpb",
    "vss",
-   0.2759
+   1.4581
   ],
   [
    "p",
@@ -5137,142 +5126,122 @@
   [
    "p",
    "tail",
-   9.9508
-  ],
-  [
-   "p",
-   "top",
-   1.1384
+   4.0222
   ],
   [
    "p",
    "vcm",
-   14.5553
+   4.1154
   ],
   [
    "p",
    "vdd",
-   14.6428
+   6.2734
   ],
   [
    "p",
    "vss",
-   9.2399
+   11.5041
   ],
   [
    "pht",
    "phtb",
-   54.3618
+   24.1376
   ],
   [
    "pht",
    "s0",
-   16.4131
+   1.0528
   ],
   [
    "pht",
    "s0n",
-   24.1349
-  ],
-  [
-   "pht",
-   "setn0",
-   0.2941
+   13.0424
   ],
   [
    "pht",
    "top",
-   12.4822
+   5.5698
   ],
   [
    "pht",
    "vcm",
-   5.0365
+   2.2753
   ],
   [
    "pht",
    "vdd",
-   0.288
+   0.3885
   ],
   [
    "pht",
    "vss",
-   3.7621
+   78.7179
   ],
   [
    "phtb",
    "s0",
-   17.8715
+   2.2173
   ],
   [
    "phtb",
    "s0n",
-   16.4249
-  ],
-  [
-   "phtb",
-   "setn0",
-   0.4492
+   1.0528
   ],
   [
    "phtb",
    "top",
-   0.0603
+   0.0666
   ],
   [
    "phtb",
    "vcm",
-   4.72
+   2.0852
   ],
   [
    "phtb",
    "vdd",
-   4.9646
+   2.3774
   ],
   [
    "phtb",
    "vss",
-   0.2759
+   82.0555
   ],
   [
    "q",
    "tail",
-   9.7551
+   4.0159
   ],
   [
    "q",
    "top",
-   14.8196
-  ],
-  [
-   "q",
-   "vcm",
-   4.1614
+   4.2369
   ],
   [
    "q",
    "vdd",
-   14.8132
+   6.4439
   ],
   [
    "q",
    "vss",
-   8.0601
+   11.7392
   ],
   [
    "q0",
    "q0b",
-   0.9362
+   6.5281
   ],
   [
    "q0",
    "q1",
-   9.3773
+   1.3311
   ],
   [
    "q0",
    "q2",
-   0.2701
+   0.3114
   ],
   [
    "q0",
@@ -5282,37 +5251,47 @@
   [
    "q0",
    "vss",
-   21.5333
+   42.5166
+  ],
+  [
+   "q0b",
+   "q1",
+   4.4425
   ],
   [
    "q0b",
    "s0a",
-   2.5307
+   0.8601
+  ],
+  [
+   "q0b",
+   "setb1",
+   1.4017
   ],
   [
    "q0b",
    "vdd",
-   0.2321
+   0.2133
   ],
   [
    "q0b",
    "vss",
-   0.2511
+   26.8296
   ],
   [
    "q1",
    "q1b",
-   1.1193
+   4.6592
   ],
   [
    "q1",
    "q2",
-   0.2988
+   0.3814
   ],
   [
    "q1",
    "rst",
-   0.2922
+   0.3563
   ],
   [
    "q1",
@@ -5322,42 +5301,52 @@
   [
    "q1",
    "vss",
-   5.7472
+   37.3414
+  ],
+  [
+   "q1b",
+   "q2",
+   4.0141
   ],
   [
    "q1b",
    "q2b",
-   2.8603
+   1.0819
+  ],
+  [
+   "q1b",
+   "setb1",
+   1.086
   ],
   [
    "q1b",
    "vdd",
-   0.2321
+   0.2133
   ],
   [
    "q1b",
    "vss",
-   0.2511
+   19.9457
   ],
   [
    "q2",
    "q2b",
-   1.4856
+   4.5087
   ],
   [
    "q2",
    "rst",
-   0.3087
+   0.4459
   ],
   [
    "q2",
    "setb0",
-   0.2786
+   0.3542
   ],
   [
    "q2",
    "setb1",
-   0.2786
+   0.2849
   ],
   [
    "q2",
@@ -5367,192 +5356,202 @@
   [
    "q2",
    "vss",
-   0.3816
+   40.1144
   ],
   [
    "q2b",
    "vdd",
-   0.2264
+   0.2075
   ],
   [
    "q2b",
    "vss",
-   0.2264
+   14.2231
   ],
   [
    "r0",
    "r0b",
-   8.6278
+   1.1068
   ],
   [
    "r0",
    "setb0",
-   4.1446
+   1.0064
+  ],
+  [
+   "r0",
+   "setb1",
+   2.0903
   ],
   [
    "r0",
    "setn0",
-   4.9558
+   0.7523
   ],
   [
    "r0",
    "vdd",
-   0.3
+   0.2749
   ],
   [
    "r0",
    "vss",
-   0.338
+   9.6664
   ],
   [
    "r0b",
    "vdd",
-   0.2201
+   0.2075
   ],
   [
    "r0b",
    "vss",
-   0.2201
+   0.7408
   ],
   [
    "r1",
    "r1b",
-   10.4591
+   1.1068
   ],
   [
    "r1",
    "setb1",
-   3.929
+   2.9375
   ],
   [
    "r1",
    "setn1",
-   6.1245
+   0.7523
   ],
   [
    "r1",
    "vdd",
-   0.3
+   0.2749
   ],
   [
    "r1",
    "vss",
-   0.338
+   9.6664
   ],
   [
    "r1b",
    "vdd",
-   0.2201
+   0.2075
   ],
   [
    "r1b",
    "vss",
-   0.2201
+   0.7408
   ],
   [
    "r2",
    "r2b",
-   12.2905
+   1.1068
   ],
   [
    "r2",
    "setb2",
-   3.7135
+   0.8986
   ],
   [
    "r2",
    "setn2",
-   7.2023
+   0.7523
   ],
   [
    "r2",
    "vdd",
-   0.3
+   0.2749
   ],
   [
    "r2",
    "vss",
-   0.338
+   10.0352
   ],
   [
    "r2b",
    "vdd",
-   0.2201
+   0.2075
   ],
   [
    "r2b",
    "vss",
-   0.2201
+   0.7408
   ],
   [
    "r3",
    "r3b",
-   10.8496
+   0.7664
   ],
   [
    "r3",
    "setb3",
-   3.4979
+   0.8986
   ],
   [
    "r3",
    "setn3",
-   8.2801
+   0.7523
   ],
   [
    "r3",
    "vdd",
-   0.2138
+   0.1887
   ],
   [
    "r3",
    "vss",
-   0.2517
+   9.5551
   ],
   [
    "r3b",
    "vdd",
-   0.2201
+   0.2075
   ],
   [
    "r3b",
    "vss",
-   0.2201
+   0.7408
+  ],
+  [
+   "rst",
+   "vss",
+   0.151
   ],
   [
    "s0",
    "s0n",
-   49.9131
+   29.0998
   ],
   [
    "s0",
    "setb2",
-   1.4092
+   9.7106
   ],
   [
    "s0",
    "setb3",
-   1.3329
+   0.7547
   ],
   [
    "s0",
    "upb0",
-   3.7132
+   1.9999
   ],
   [
    "s0",
    "upb1",
-   1.6166
+   0.7635
   ],
   [
    "s0",
    "upb2",
-   1.6166
+   0.7635
   ],
   [
    "s0",
    "upb3",
-   1.6166
+   0.7635
   ],
   [
    "s0",
@@ -5562,22 +5561,27 @@
   [
    "s0",
    "vin",
-   72.9653
+   43.0496
   ],
   [
    "s0",
    "vss",
-   17.0288
+   96.4191
+  ],
+  [
+   "s0a",
+   "setb1",
+   0.2219
   ],
   [
    "s0a",
    "vdd",
-   0.1897
+   0.1771
   ],
   [
    "s0a",
    "vss",
-   0.1897
+   1.1853
   ],
   [
    "s0n",
@@ -5587,27 +5591,27 @@
   [
    "s0n",
    "upb0",
-   9.9764
+   5.3539
   ],
   [
    "s0n",
    "upb1",
-   7.1748
+   4.005
   ],
   [
    "s0n",
    "upb2",
-   5.5082
+   2.718
   ],
   [
    "s0n",
    "upb3",
-   8.2455
+   2.718
   ],
   [
    "s0n",
    "vdd",
-   23.8242
+   11.1762
   ],
   [
    "s0n",
@@ -5617,42 +5621,47 @@
   [
    "s0n",
    "vss",
-   13.9734
+   95.5794
   ],
   [
    "setb0",
    "setn0",
-   5.3179
+   0.7727
   ],
   [
    "setb0",
    "vdd",
-   0.319
+   4.3265
   ],
   [
    "setb0",
    "vss",
-   0.319
+   18.4785
   ],
   [
    "setb1",
    "setn1",
-   6.3653
+   0.9694
   ],
   [
    "setb1",
    "vdd",
-   0.319
+   0.2939
   ],
   [
    "setb1",
    "vss",
-   0.319
+   33.6704
+  ],
+  [
+   "setb2",
+   "setb3",
+   11.0296
   ],
   [
    "setb2",
    "setn2",
-   6.006
+   0.9694
   ],
   [
    "setb2",
@@ -5662,12 +5671,12 @@
   [
    "setb2",
    "vss",
-   0.2328
+   49.6473
   ],
   [
    "setb3",
    "setn3",
-   5.6467
+   0.9694
   ],
   [
    "setb3",
@@ -5677,187 +5686,167 @@
   [
    "setb3",
    "vss",
-   0.319
+   64.7074
   ],
   [
    "setn0",
    "vdd",
-   0.1897
+   0.1771
   ],
   [
    "setn0",
    "vss",
-   0.1897
-  ],
-  [
-   "setn1",
-   "upb0",
-   0.3608
+   2.1606
   ],
   [
    "setn1",
    "vdd",
-   0.2759
+   0.2634
   ],
   [
    "setn1",
    "vss",
-   0.2759
-  ],
-  [
-   "setn2",
-   "upb1",
-   0.3608
+   1.8529
   ],
   [
    "setn2",
    "vdd",
-   0.2759
+   0.2634
   ],
   [
    "setn2",
    "vss",
-   0.2759
-  ],
-  [
-   "setn3",
-   "upb2",
-   0.4492
+   1.8529
   ],
   [
    "setn3",
    "vdd",
-   0.2759
+   0.2634
   ],
   [
    "setn3",
    "vss",
-   0.2759
+   2.2468
   ],
   [
    "tail",
    "top",
-   4.5482
+   1.6826
   ],
   [
    "tail",
    "vcm",
-   4.654
+   1.6889
   ],
   [
    "tail",
    "vss",
-   22.0504
+   10.1129
   ],
   [
    "top",
    "vcm",
-   15.3559
-  ],
-  [
-   "top",
-   "vdd",
-   2.847
+   6.1831
   ],
   [
    "top",
    "vss",
-   8.5686
+   23.2111
   ],
   [
    "upb0",
    "upb1",
-   5.3267
+   2.4391
   ],
   [
    "upb0",
    "upb2",
+   1.0528
+  ],
+  [
+   "upb0",
+   "vdd",
+   4.8396
+  ],
+  [
+   "upb0",
+   "vref",
+   2.4242
+  ],
+  [
+   "upb0",
+   "vss",
+   54.9806
+  ],
+  [
+   "upb1",
+   "upb2",
+   2.5469
+  ],
+  [
+   "upb1",
+   "upb3",
    1.1034
   ],
   [
-   "upb0",
-   "vdd",
-   11.5143
-  ],
-  [
-   "upb0",
-   "vref",
-   5.0376
-  ],
-  [
-   "upb0",
-   "vss",
-   0.1825
-  ],
-  [
-   "upb1",
-   "upb2",
-   4.6755
-  ],
-  [
-   "upb1",
-   "upb3",
-   0.6733
-  ],
-  [
    "upb1",
    "vdd",
-   9.6719
+   4.8396
   ],
   [
    "upb1",
    "vref",
-   4.9449
+   2.4242
   ],
   [
    "upb1",
    "vss",
-   0.1825
+   43.6491
   ],
   [
    "upb2",
    "upb3",
-   4.0242
+   2.6547
   ],
   [
    "upb2",
    "vdd",
-   10.6806
+   5.7218
   ],
   [
    "upb2",
    "vref",
-   4.9449
+   2.4242
   ],
   [
    "upb2",
    "vss",
-   0.1825
+   32.7116
   ],
   [
    "upb3",
    "vdd",
-   10.7449
+   6.5055
   ],
   [
    "upb3",
    "vref",
-   4.9386
+   2.4179
   ],
   [
    "upb3",
    "vss",
-   0.4575
+   22.4538
   ],
   [
    "vcm",
    "vdd",
-   0.1328
+   4.442
   ],
   [
    "vcm",
    "vss",
-   8.5776
+   23.3247
   ],
   [
    "vdd",
@@ -5867,17 +5856,22 @@
   [
    "vdd",
    "vref",
-   3.107
+   1.4274
   ],
   [
    "vdd",
    "vss",
-   45.2886
+   151.6065
+  ],
+  [
+   "vin",
+   "vss",
+   7.8755
   ],
   [
    "vref",
    "vss",
-   9.5609
+   11.0392
   ]
  ]
 }

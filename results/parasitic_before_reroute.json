@@ -1,0 +1,142 @@
+{
+ "flat": {
+  "ramp": {
+   "codes_seen": 16,
+   "monotonic": true,
+   "dnl_max_abs": 0.125,
+   "inl_vs_ideal_max_abs": 0.125,
+   "inl_best_fit_max_abs": 0.1077380952380933
+  },
+  "sine": {
+   "SNDR_dB": 25.65,
+   "ENOB": 3.968,
+   "SFDR_dB": 34.61
+  }
+ },
+ "par": {
+  "ramp": {
+   "codes_seen": 9,
+   "monotonic": false,
+   "dnl_max_abs": 5.5,
+   "inl_vs_ideal_max_abs": 7.0,
+   "inl_best_fit_max_abs": 4.31614583333333
+  },
+  "sine": {
+   "SNDR_dB": 5.45,
+   "ENOB": 0.613,
+   "SFDR_dB": 8.21
+  }
+ },
+ "note": "first routing (one unshielded Metal4 track per net), same estimate and tests; kept for comparison",
+ "ablation_16_step_ramp_codes": {
+  "note": "one group of estimated capacitors at a time; ideal result is 0..15",
+  "ground_capacitance_only": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "comparator_nets_only": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "top_plate_only": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   15,
+   15
+  ],
+  "digital_nets_only": [
+   1,
+   1,
+   2,
+   2,
+   3,
+   4,
+   6,
+   7,
+   8,
+   9,
+   10,
+   10,
+   11,
+   12,
+   14,
+   15
+  ],
+  "all_except_comparator_nets": [
+   2,
+   2,
+   2,
+   3,
+   3,
+   4,
+   6,
+   7,
+   8,
+   9,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14
+  ],
+  "all": [
+   1,
+   1,
+   1,
+   1,
+   3,
+   3,
+   3,
+   3,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7,
+   7
+  ]
+ }
+}

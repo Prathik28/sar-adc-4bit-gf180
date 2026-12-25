@@ -9,6 +9,10 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import klayout.db as db
 import router, stdcells, analog_cells, lvs_lite, drc_lite
 
+# Track order. Switching nodes go low, so their vertical wires are short; the capacitor top plate, the node that
+# decides every bit, goes highest, so its neighbours run alongside it for as little as possible.
+NOISY = {"q", "p", "tail", "outn", "outp", "pht", "phtb", "clkc"}
+LEVEL = lambda n: 0 if n in NOISY else 2 if n == "top" else 1
 SPICE = pathlib.Path(__file__).resolve().parent.parent / "spice" / "adc_130b.sp"
 
 
@@ -66,9 +70,11 @@ def build(verbose=True, track0=12.5):
     router.GAP_X = saved
     row.x0 = min(ox + c["x0"] for _, _, ox, c in row.placed) - 0.5
     row.x1 = max(ox + c["x1"] for _, _, ox, c in row.placed) + 0.5
-    tracks = router.route(row, pins_of_net, skip=(), track0=track0)
+    tracks = router.route(row, pins_of_net, skip=(), track0=track0, exclusive=frozenset(pins_of_net), level=LEVEL)
+    q = pins_of_net["vss"][0]
+    riser = router.shield(row, tracks, q["x"], q["y"])
     row.top.flatten(True)
-    info = dict(row=row, pins=pins_of_net, tracks=tracks, ref=ref, count=len(order))
+    info = dict(row=row, pins=pins_of_net, tracks=tracks, ref=ref, count=len(order), riser=riser)
     if verbose:
         print(f"{len(order)} analog cells ({len(devs)} transistors + {len(tgws)} transmission gates), "
               f"{len(tracks)} nets, {row.x1 - row.x0:.0f} um wide")

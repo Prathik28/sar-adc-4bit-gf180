@@ -26,7 +26,9 @@ def copy_in(dst_ly, dst_cell, src_ly, src_cell, dx, dy):
 
 
 def build(verbose=True, channel=True, caps=True):
-    dig = router.build(verbose=False, rail_pins=True)
+    devs, tgws = analog.parse()
+    analog_nets = {n for d in devs for n in d[2:6]} | {n for t in tgws for n in t[1:5]} | {"vdd", "vss"}
+    dig = router.build(verbose=False, rail_pins=True, exclusive=frozenset(analog_nets))
     ana = analog.build(verbose=False, track0=max(dig["tracks"].values()) + 3.0)   # all analog tracks above all digital tracks
     cly, ctop, cpins = caprow.build()
     drow, arow = dig["row"], ana["row"]
@@ -58,7 +60,8 @@ def build(verbose=True, channel=True, caps=True):
     # --- capacitor row above the analog tracks; find an x offset where its wires clear the analog Metal3 verticals
     ytop_tracks = max(ana["tracks"].values())
     CY = ytop_tracks + 6.0
-    verticals = []                                              # (x, ylo, yhi) of analog pin wires, in top coordinates
+    rx, rlo, rhi = ana["riser"]
+    verticals = [(rx + ADX, rlo, rhi)]                          # (x, ylo, yhi) of analog Metal3 wires, in top coordinates
     for n, ps in ana["pins"].items():
         for q in ps:
             verticals.append((q["x"] + ADX, q["y"] - 0.19, ana["tracks"][n] + 0.19))
@@ -72,7 +75,7 @@ def build(verbose=True, channel=True, caps=True):
             xp = cx + cpins[pin]["x"]
             yb = ana["tracks"][net]
             for vx, vlo, vhi in verticals:
-                if vhi >= yb - 0.19 and vlo <= CY and abs(vx - xp) < 0.70:
+                if vhi >= yb - 0.19 and vlo <= CY and abs(vx - xp) < (2.0 if net == "top" else 0.70):   # keep the top-plate wire apart
                     ok = False; break
             if not ok: break
         if ok:

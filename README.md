@@ -8,7 +8,7 @@ Course project for EEE F376 (Design Project), BITS Pilani, K K Birla Goa Campus,
 
 **Status**
 - Digital: complete and verified in simulation (RTL, gate-level cross-check, post-synthesis) and by formal proof.
-- Analog: complete in simulation (typical, corners, mismatch, dynamic test, MIM capacitors, input-noise sweep, comparator-offset Monte Carlo per corner). The main flow uses open-source GF180MCU models in ngspice; a Cadence Spectre port on the gpdk180 kit reruns the same tests and is reported separately, labelled gpdk180. Layout: complete at block and top level (175 digital cells, comparator, DAC switches, sampling gates, 16 unit capacitors, inter-block wiring); 0 violations in a 54-rule subset and LVS-matched to the simulated netlist; no foundry signoff DRC and no parasitic extraction (see [Not verified](#not-verified)).
+- Analog: complete in simulation (typical, corners, mismatch, dynamic test, MIM capacitors, input-noise sweep, comparator-offset Monte Carlo per corner). The main flow uses open-source GF180MCU models in ngspice; a Cadence Spectre port on the gpdk180 kit reruns the same tests and is reported separately, labelled gpdk180. Layout: complete at block and top level (175 digital cells, comparator, DAC switches, sampling gates, 16 unit capacitors, inter-block wiring); 0 violations in a 54-rule subset and LVS-matched to the simulated netlist; no foundry signoff DRC and no signoff extraction; wiring capacitance is estimated and re-simulated (see [Not verified](#not-verified)).
 - FPGA: Vivado script and constraints are provided but **have not been run**.
 
 ## How it works
@@ -124,11 +124,11 @@ The checks were mutation-tested: inverting the comparator polarity or skipping a
 
 ### Layout (complete at block and top level, checked with a rule subset and LVS)
 
-`layout/` is a Python layout flow built on the foundry's own GF180MCU device generators (NMOS, PMOS and MIM capacitor), run through the standalone `klayout` Python module. `python layout/top.py` builds the whole converter (`layout/adc4.gds`, picture `layout/adc4_layout.png`, 633 x 158 um) from the same netlist that was simulated:
+`layout/` is a Python layout flow built on the foundry's own GF180MCU device generators (NMOS, PMOS and MIM capacitor), run through the standalone `klayout` Python module. `python layout/top.py` builds the whole converter (`layout/adc4.gds`, picture `layout/adc4_layout.png`, 634 x 102 um) from the same netlist that was simulated:
 
 | Block | What is in it | Files |
 |---|---|---|
-| Digital core | 175 logic cells (94 inverters, 37 NAND2, 16 NOR2, 28 transmission gates): FSM, output decoder, SAR register, flip-flops, latch buffers. One row with continuous rails, n-well, implant bands and a tap pair every 16 um; one Metal4 track per net with Metal3 branches (165 signal nets) | `router.py`, `stdcells.py`, `spicenet.py` |
+| Digital core | 175 logic cells (94 inverters, 37 NAND2, 16 NOR2, 28 transmission gates): FSM, output decoder, SAR register, flip-flops, latch buffers. One row with continuous rails, n-well, implant bands and a tap pair every 16 um; Metal4 tracks with Metal3 branches (165 signal nets; nets that do not overlap share a track, and a grounded Metal4 shield separates neighbouring tracks) | `router.py`, `stdcells.py`, `spicenet.py` |
 | Analog block | StrongARM comparator (11 transistors), the four DAC reference switches plus the dummy switch (9 transistors, W = 4 um) and the six 8 um sampling transmission gates; each transistor has its own tap | `analog.py`, `analog_cells.py` |
 | Capacitor row | 16 identical foundry MIM unit capacitors (3.31 um, 25 fF in the model), ordered 8 / 4 / 2 / 1 / 1 so every bit reaches the lower edge; Metal3 joins each bit, Metal4 joins all top plates | `caprow.py` |
 | Top level | the three blocks, 17 nets shared between digital and analog (clkc, s0, s0n, pht, phtb, outn, outp, upb0..3, dn0..3, vdd, vss) joined in dedicated columns, capacitor row wired down to the analog tracks | `top.py` |
@@ -148,10 +148,28 @@ Limits, stated plainly:
 - LVS builds its reference netlist with the same SPICE parser that drives placement, so it cannot catch a parser error. One got through: an earlier version also placed the two transistors inside the `TGW` subcircuit definition as separate devices (490 transistors, 642 x 161 um) while LVS reported a match. `analog.py` now skips subcircuit bodies.
 - The rule check is **not** the foundry signoff deck (it needs KLayout's Ruby engine) and the LVS is my own extraction recipe; both cover only what is listed in `drc_lite.py` / `lvs_lite.py`. Gate length, source / drain extension and the MIM geometry come from the foundry generators and are not re-checked.
 - The comparator is a plain placement of its 11 transistors, not a matched or symmetric layout, and there are no guard rings or dummy devices; the capacitors have no dummy ring and the one-row arrangement is not common-centroid.
-- The layout is routing-dominated (long single-row digital core, one track per net, generous pitches) and not area-optimised; there is no pad ring or ESD, so external nets (vin, vref, vcm, rst, clk, eoc, ...) end at their tracks.
-- **No parasitics were extracted or simulated** (no open extractor was available in this setup), so no post-layout simulation exists.
+- The layout is routing-dominated (long single-row digital core, shielded tracks, generous pitches) and not area-optimised; there is no pad ring or ESD, so external nets (vin, vref, vcm, rst, clk, eoc, ...) end at their tracks.
+- **No signoff parasitic extraction.** Wiring capacitance is estimated by my own script (next section); wiring resistance is not modelled at all.
 
 Run it with `make layout`.
+
+### Wiring capacitance (estimate) and what it changed
+
+`layout/parasitics.py` estimates the capacitance of the wiring from the layout's extracted connectivity: each net's area and edge to substrate, crossings between adjacent metal layers, and side-by-side wires on one layer, with the nominal GF180MCU coefficients of the [open_pdks](https://github.com/RTimothyEdwards/open_pdks) Magic technology file. `scripts/parasitic_sim.py` puts them into the netlist (flattened to leaf cells; the flattened netlist without them reproduces the earlier ramp and sine results exactly) and simulates both. **This is an estimate, not an extraction:** no shielding or fringe between layers, no resistance, no coupling between non-adjacent layers.
+
+**The first routing did not work.** With one unshielded track per net, long wires ran side by side for hundreds of um. The estimate gave 9 of 16 codes, a non-monotonic transfer curve and ENOB 0.61. Switching groups of capacitors on one at a time showed that capacitance to ground was harmless and that coupling, between digital wires and onto the capacitor top plate, caused it, even though that layout passed the rule subset and LVS.
+
+**Changes:** a grounded shield between tracks, tracks shared between nets that do not overlap (much shorter vertical wires), comparator and clock nets on the lowest analog tracks, the top plate on the highest, and its riser kept apart from the others.
+
+| Typical, 27 C, 2 V, ideal capacitors | No wiring capacitance | First routing | Present routing |
+|---|---|---|---|
+| Codes seen (256-step ramp) | 16/16 | 9/16 | 16/16 |
+| Max abs DNL / INL against ideal (LSB) | 0.125 / 0.125 | 5.50 / 7.00 | 0.188 / 0.563 |
+| Best-fit INL (LSB) | 0.108 | 4.32 | 0.152 |
+| Sine test ENOB (bits) | 3.97 | 0.61 | 3.81 |
+| Top plate: capacitance to ground / coupling (fF) | 20 (assumed) | 28 / 66 | 22 / 43 |
+
+What remains with the present routing: the whole curve sits 0.3 to 0.5 LSB low (the INL against ideal is mostly this offset), and in the ramp the first conversion after reset read one code low once (11 instead of 12 at 1.496 V; the same input reads 12 later in a run). PVT corners, mismatch, MIM models and noise have **not** been re-run with the wiring capacitance. Data: `results/parasitics_estimate.json`, `results/parasitic_sim.json`, `results/parasitic_before_reroute.json`. Run with `python layout/parasitics.py && python scripts/parasitic_sim.py` (ngspice, numpy and klayout; about 25 minutes).
 
 ### Extra verification: GF180MCU, ngspice 36
 
@@ -244,7 +262,7 @@ Set `GF180_MODELS` to use a PDK checkout in another location. The 128-step ramp 
 
 ## Not verified
 
-- **Layout and parasitics.** The whole converter is laid out (see Layout above), but it is checked only with a rule subset and my own LVS. It has no pad ring, and the comparator and capacitors are not matched layouts. Foundry signoff checks (DRC and LVS) and parasitic extraction have not been done; the only parasitic simulated is a 20 fF top-plate capacitor.
+- **Layout and parasitics.** The whole converter is laid out (see Layout above), but it is checked only with a rule subset and my own LVS. It has no pad ring, and the comparator and capacitors are not matched layouts. Foundry signoff checks (DRC and LVS) and signoff parasitic extraction have not been done. Wiring capacitance is only estimated (see above), and only at the typical corner with ideal capacitors.
 - **Cadence design flow.** The original Virtuoso schematic and the course PDK setup were not used. Cadence Spectre was run only on the netlists ported to the gpdk180 kit (section above; gpdk180 numbers, not GF180). Circuit parameters of that port (1.8 V supply, 0.18 um length) are not the original design's.
 - **MIM capacitors.** Simulated with the PDK MIM models: typical corner (both PDK revisions) and the ss / 125 C and ff / -40 C corners (newer PDK revision with ngspice 42 only, because the older revision aborts). The 256-step MIM ramp and the Spectre MIM runs use one model each. The GF180 PDK has no per-instance MIM mismatch (only a global skew); the converter-level mismatch runs use ideal capacitors, so capacitor mismatch is only covered by the behavioural Monte Carlo.
 - **Noise.** Only an injected white-noise source at the input was swept (0.1 to 20 mV rms, one realisation per level). Device thermal / flicker noise, kT/C sampling noise (calculated only) and clock jitter were not simulated.
